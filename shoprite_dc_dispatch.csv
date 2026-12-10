@@ -1,0 +1,121 @@
+Dispatch_ID,Dispatch_Date,Store_ID,Product,Units_Dispatched,DC_Origin
+DC9001,06/09/2026 19:05,SR005,Rooibos Tea 80s,,Centurion DC
+DC9002,08-Mar-2026,SR005,Danone Yoghurt 1kg,120.0,Brackenfell DC
+DC9003,04/14/2026 20:18,SR005,Omo Washing Powder 2kg,48.0,Centurion DC
+DC9004,26-Mar-2026,SR003,Dettol Soap 150g,240.0,Durban DC
+DC9005,2026-08-25,SR001,Ace Maize Meal 5kg,48.0,Centurion DC
+DC9006,05/17/2026 07:29,SR004,Tastic Rice 2kg,,Durban DC
+DC9007,2026/05/16,SR004,Ricoffy Coffee 250g,24.0,Brackenfell DC
+DC9008,2026/03/19,SR004,Koo Baked Beans 410g,120.0,Durban DC
+DC9009,14-Aug-2026,SR003,Albany Brown Bread 700g,24.0,Centurion DC
+DC9010,05-Aug-2026,SR006,Colgate Toothpaste 100ml,48.0,Brackenfell DC
+DC9011,2026/05/22,SR002,Chicken Braai Pack 2kg,120.0,Durban DC
+DC9012,26/01/2026,SR004,Danone Yoghurt 1kg,24.0,Centurion DC
+DC9013,19-Jan-2026,SR001,Albany Brown Bread 700g,48.0,Centurion DC
+DC9014,2026/05/22,SR005,Danone Yoghurt 1kg,,Durban DC
+DC9015,21/07/2026,SR004,Colgate Toothpaste 100ml,,Durban DC
+DC9016,16/04/2026,SR003,Sunlight Dish Liquid 750ml,96.0,Durban DC
+DC9017,2026-05-28,SR003,Chicken Braai Pack 2kg,24.0,Centurion DC
+DC9018,02-Sep-2026,SR005,Chicken Braai Pack 2kg,,Centurion DC
+DC9019,05/02/2026,SR002,Rooibos Tea 80s,96.0,Brackenfell DC
+DC9020,31-Aug-2026,SR002,Sasko White Bread 700g,24.0,Centurion DC
+DC9021,2026-03-29,SR003,Clover Full Cream Milk 1L,240.0,Brackenfell DC
+DC9022,01/01/2026,SR004,Boerewors 1kg,120.0,Centurion DC
+DC9023,18-Oct-2026,SR001,Sasko White Bread 700g,48.0,Durban DC
+DC9024,2026-03-17,SR005,Tastic Rice 2kg,24.0,Brackenfell DC
+DC9025,20-Aug-2026,SR006,Rooibos Tea 80s,240.0,Brackenfell DC
+DC9026,05/10/2026 13:13,SR006,Sunlight Dish Liquid 750ml,24.0,Brackenfell DC
+DC9027,2026/09/23,SR003,Rooibos Tea 80s,120.0,Centurion DC
+DC9028,24/11/2026,SR003,Omo Washing Powder 2kg,120.0,Centurion DC
+DC9029,2026-07-02,SR006,Ace Maize Meal 5kg,48.0,Durban DC
+DC9030,2026-07-04,SR006,Dettol Soap 150g,48.0,Brackenfell DC
+DC9031,2026/05/21,SR006,Danone Yoghurt 1kg,120.0,Durban DC
+DC9032,06/28/2026 12:39,SR002,Excella Sunflower Oil 2L,240.0,Brackenfell DC
+DC9033,2026/04/08,SR003,Coca-Cola 2L,240.0,Durban DC
+DC9034,03/04/2026 14:23,SR003,Chicken Braai Pack 2kg,240.0,Brackenfell DC
+DC9035,05/01/2026,SR003,Danone Yoghurt 1kg,120.0,Durban DC
+DC9036,2026/05/29,SR002,Omo Washing Powder 2kg,,Centurion DC
+DC9037,28-May-2026,SR003,Sunlight Dish Liquid 750ml,24.0,Brackenfell DC
+DC9038,2026-05-25,SR001,Koo Baked Beans 410g,24.0,Brackenfell DC
+DC9039,2026-08-09,SR003,Sasko White Bread 700g,24.0,Brackenfell DC
+DC9040,2026/05/26,SR002,Ricoffy Coffee 250g,,Durban DC
+DC9041,19/05/2026,SR002,Clover Full Cream Milk 1L,120.0,Durban DC
+DC9042,04/23/2026 07:32,SR001,Coca-Cola 2L,96.0,Centurion DC
+DC9043,2026-08-05,SR006,Colgate Toothpaste 100ml,96.0,Brackenfell DC
+DC9044,03/30/2026 16:37,SR005,Coca-Cola 2L,,Brackenfell DC
+DC9045,13/04/2026,SR005,Ace Maize Meal 5kg,120.0,Durban DC
+DC9046,06-Jun-2026,SR002,Coca-Cola 2L,240.0,Durban DC
+DC9047,04/04/2026 13:24,SR004,Handy Andy 750ml,24.0,Centurion DC
+DC9048,10-Jun-2026,SR005,Vaseline Lotion 400ml,120.0,Brackenfell DC
+DC9049,08/04/2026 14:00,SR004,Vaseline Lotion 400ml,24.0,Durban DC
+DC9050,15/02/2026,SR001,Dettol Soap 150g,240.0,Brackenfell DC
+DC9051,20/09/2026,SR002,Boerewors 1kg,240.0,Durban DC
+DC9052,01/28/2026 19:53,SR005,Coca-Cola 2L,48.0,Brackenfell DC
+DC9053,2026/08/25,SR006,Sasko White Bread 700g,120.0,Centurion DC
+DC9054,2026-05-19,SR001,Albany Brown Bread 700g,96.0,Durban DC
+DC9055,17-Oct-2026,SR001,Coca-Cola 2L,24.0,Centurion DC
+DC9056,2026-09-19,SR006,Boerewors 1kg,,Centurion DC
+DC9057,10/15/2026 19:38,SR005,Ace Maize Meal 5kg,48.0,Centurion DC
+DC9058,04-Jun-2026,SR006,Ace Maize Meal 5kg,,Centurion DC
+DC9059,2026-04-13,SR004,Chicken Braai Pack 2kg,24.0,Centurion DC
+DC9060,24/09/2026,SR005,Danone Yoghurt 1kg,48.0,Centurion DC
+DC9061,09/16/2026 14:34,SR004,Sasko White Bread 700g,24.0,Centurion DC
+DC9062,05/09/2026,SR003,Colgate Toothpaste 100ml,240.0,Brackenfell DC
+DC9063,11/12/2026 09:06,SR005,Vaseline Lotion 400ml,48.0,Durban DC
+DC9064,14/03/2026,SR001,Tastic Rice 2kg,48.0,Durban DC
+DC9065,04/13/2026 15:07,SR006,Handy Andy 750ml,96.0,Brackenfell DC
+DC9066,29-Oct-2026,SR006,Danone Yoghurt 1kg,,Brackenfell DC
+DC9067,02/24/2026 14:55,SR004,Colgate Toothpaste 100ml,120.0,Centurion DC
+DC9068,2026/08/23,SR001,Coca-Cola 2L,120.0,Centurion DC
+DC9069,2026/01/18,SR005,Coca-Cola 2L,120.0,Centurion DC
+DC9070,08/28/2026 19:20,SR003,Ace Maize Meal 5kg,96.0,Centurion DC
+DC9071,14/09/2026,SR002,Ricoffy Coffee 250g,96.0,Durban DC
+DC9072,20/09/2026,SR005,Colgate Toothpaste 100ml,,Centurion DC
+DC9073,23/06/2026,SR003,Boerewors 1kg,96.0,Durban DC
+DC9074,02/04/2026 18:00,SR003,Colgate Toothpaste 100ml,120.0,Brackenfell DC
+DC9075,2026/10/22,SR005,Tastic Rice 2kg,,Durban DC
+DC9076,2026/06/15,SR003,Ace Maize Meal 5kg,96.0,Durban DC
+DC9077,2026-02-04,SR005,Colgate Toothpaste 100ml,,Centurion DC
+DC9078,02/24/2026 15:31,SR002,Danone Yoghurt 1kg,96.0,Centurion DC
+DC9079,02/23/2026 09:58,SR006,Rama Margarine 500g,120.0,Centurion DC
+DC9080,2026-05-09,SR001,Chicken Braai Pack 2kg,,Centurion DC
+DC9081,2026-11-07,SR004,Ricoffy Coffee 250g,48.0,Brackenfell DC
+DC9082,2026/07/13,SR001,Vaseline Lotion 400ml,240.0,Centurion DC
+DC9083,09-Sep-2026,SR002,Excella Sunflower Oil 2L,48.0,Centurion DC
+DC9084,2026/08/11,SR006,Tastic Rice 2kg,48.0,Centurion DC
+DC9085,2026-11-19,SR005,Sasko White Bread 700g,48.0,Centurion DC
+DC9086,07/04/2026 20:12,SR002,Sasko White Bread 700g,240.0,Durban DC
+DC9087,2026/04/05,SR001,Rooibos Tea 80s,120.0,Centurion DC
+DC9088,31-Aug-2026,SR002,Boerewors 1kg,96.0,Durban DC
+DC9089,02/04/2026 14:29,SR005,Ace Maize Meal 5kg,,Brackenfell DC
+DC9090,2026/02/10,SR001,Boerewors 1kg,96.0,Centurion DC
+DC9091,2026/04/29,SR001,Sunlight Dish Liquid 750ml,240.0,Brackenfell DC
+DC9092,05/29/2026 11:17,SR001,Rama Margarine 500g,,Brackenfell DC
+DC9093,2026/05/28,SR001,Tastic Rice 2kg,240.0,Centurion DC
+DC9094,09/14/2026 12:19,SR005,Chicken Braai Pack 2kg,240.0,Centurion DC
+DC9095,26-Oct-2026,SR005,Danone Yoghurt 1kg,,Centurion DC
+DC9096,04/08/2026,SR001,Rooibos Tea 80s,96.0,Centurion DC
+DC9097,08-Oct-2026,SR002,Koo Baked Beans 410g,,Centurion DC
+DC9098,2026/02/07,SR002,Sunlight Dish Liquid 750ml,240.0,Durban DC
+DC9099,2026/02/06,SR001,Ricoffy Coffee 250g,,Durban DC
+DC9100,03-Sep-2026,SR001,Handy Andy 750ml,,Centurion DC
+DC9101,12/09/2026,SR001,Albany Brown Bread 700g,,Brackenfell DC
+DC9102,05/06/2026,SR004,Sunlight Dish Liquid 750ml,24.0,Centurion DC
+DC9103,10/01/2026 17:22,SR001,Koo Baked Beans 410g,,Durban DC
+DC9104,2026-10-10,SR006,Sasko White Bread 700g,120.0,Brackenfell DC
+DC9105,08/09/2026 18:58,SR006,Ace Maize Meal 5kg,240.0,Centurion DC
+DC9106,02-Mar-2026,SR001,Vaseline Lotion 400ml,96.0,Centurion DC
+DC9107,30/01/2026,SR003,Dettol Soap 150g,24.0,Durban DC
+DC9108,2026/07/31,SR001,Rama Margarine 500g,240.0,Centurion DC
+DC9109,2026-01-30,SR001,Rama Margarine 500g,48.0,Brackenfell DC
+DC9110,23-Jan-2026,SR002,Coca-Cola 2L,240.0,Durban DC
+DC9111,03/08/2026 17:20,SR002,Coca-Cola 2L,120.0,Durban DC
+DC9112,2026/02/09,SR001,Clover Full Cream Milk 1L,48.0,Brackenfell DC
+DC9113,23-Apr-2026,SR006,Ricoffy Coffee 250g,96.0,Durban DC
+DC9114,27-Sep-2026,SR003,Rama Margarine 500g,,Durban DC
+DC9115,01/28/2026 12:54,SR005,Danone Yoghurt 1kg,,Durban DC
+DC9116,10/02/2026,SR004,Excella Sunflower Oil 2L,240.0,Centurion DC
+DC9117,18-Apr-2026,SR003,Handy Andy 750ml,,Centurion DC
+DC9118,08/14/2026 18:05,SR001,Rama Margarine 500g,24.0,Centurion DC
+DC9119,2026/05/19,SR004,Albany Brown Bread 700g,120.0,Brackenfell DC
+DC9120,05/23/2026 17:24,SR001,Albany Brown Bread 700g,120.0,Centurion DC

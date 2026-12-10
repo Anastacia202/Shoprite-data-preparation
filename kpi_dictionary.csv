@@ -1,0 +1,6 @@
+KPI,Description,Calculation
+Total Revenue,Total sales generated in ZAR,Sum of Total_Sales (Total_Sales = Quantity x Unit_Price)
+Total Transactions,Number of distinct sales transactions,Count of unique Transaction_ID
+Total Customers,Number of distinct identified loyalty customers (GUEST excluded),Count of unique Customer_ID where Customer_ID != GUEST
+Average Transaction Value,Average revenue per transaction,Total Revenue / Total Transactions
+Units Sold,Total products sold,Sum of Quantity

@@ -1,0 +1,631 @@
+Transaction_ID,Date,Store_ID,Store_Name,Product,Category,Quantity,Unit_Price,Payment_Method,Customer_ID,Channel
+POS100090,11-Jan-2026,SR004,  Shoprite Cape Town Khayelitsha ,Clover Full Cream Milk 1L,dairy,3.0,22.48,Voucher,XS0196,In-Store
+POS100545,09/16/2026 19:04,SR005,Shoprite Durban Umlazi,Sasko White Bread 700g,Bakery,10.0,17.36,Card,,In-Store
+POS100414,2026-06-06,SR005,  Shoprite Durban Umlazi ,Sasko White Bread 700g,Bakery,3.0,18.8,CASH,XS0173,In-Store
+POS100208,10/22/2026 10:46,SR003,Shoprite Pretoria Mamelodi,Rama Margarine 500g,Pantry Staples,2.0,33.91,Voucher,XS0039,In-Store
+POS100026,03/24/2026 19:39,SR001,Shoprite Soweto Maponya,Sasko White Bread 700g,Bakery,1.0,17.44,eft,,In-Store
+POS100314,2026-08-20,SR003,Shoprite Pretoria Mamelodi,Handy Andy 750ml,household,4.0,30.15,EFT ,,In-Store
+POS100511,28/07/2026,SR004,Shoprite Cape Town Khayelitsha,Sunlight Dish Liquid 750ml,household,,,Cash,XS0172,In-Store
+POS100067,2026-01-19,SR004,  Shoprite Cape Town Khayelitsha ,Coca-Cola 2L,Beverages,,28.27,Voucher,XS0132,In-Store
+POS100465,11/02/2026 20:09,SR002,Shoprite Johannesburg CBD,Coca-Cola 2L,Beverages,6.0,26.88,CASH,,In-Store
+POS100163,2026/10/21,SR003,Shoprite Pretoria Mamelodi,Rooibos Tea 80s,Beverages,1.0,41.22,CASH,XS0046,In-Store
+POS100339,2026/08/25,SR002,SHOPRITE JOHANNESBURG CBD,Boerewors 1kg,Meat,5.0,96.98,voucher,,In-Store
+POS100261,28-Oct-2026,SR003,  Shoprite Pretoria Mamelodi ,Clover Full Cream Milk 1L,dairy,2.0,23.45,SASSA,,In-Store
+POS100384,08/06/2026,SR001,Shoprite Soweto Maponya,Excella Sunflower Oil 2L,Pantry Staples,3.0,86.63,Sassa card,,In-Store
+POS100445,2026/09/27,SR005,Shoprite Durban Umlazi,Coca-Cola 2L,beverages,2.0,30.15,EFT,XS0162,In-Store
+POS100159,2026/05/28,SR006,Shoprite Gqeberha North End,Sunlight Dish Liquid 750ml,Household,1.0,33.07,EFT,,In-Store
+POS100533,2026-04-25,SR003,shoprite pretoria mamelodi,Boerewors 1kg,  Meat ,1.0,93.04,SASSA Card,XS0032,In-Store
+POS100365,2026-09-23,SR004,Shoprite Cape Town Khayelitsha,Ricoffy Coffee 250g,Beverages,3.0,55.58,Card,XS0150,In-Store
+POS100470,09/07/2026 18:13,SR002,Shoprite Johannesburg CBD,Ace Maize Meal 5kg,pantry staples,1.0,-19.99,Card,,In-Store
+POS100295,11-Jul-2026,SR004,Shoprite Cape Town Khayelitsha,Sunlight Dish Liquid 750ml,Household,2.0,31.53,card,XS0064,In-Store
+POS100538,06-Sep-2026,SR003,Shoprite Pretoria Mamelodi,Ace Maize Meal 5kg,pantry staples,1.0,66.79,EFT ,XS0049,In-Store
+POS100527,2026/06/17,SR004,Shoprite Cape Town Khayelitsha,Chicken Braai Pack 2kg,Meat,4.0,111.85, Cash ,XS0022,In-Store
+POS100110,15-Jun-2026,SR005,shoprite durban umlazi,Vaseline Lotion 400ml,PERSONAL CARE,3.0,48.69,Voucher,XS0071,In-Store
+POS100158,13/10/2026,SR003,Shoprite Pretoria Mamelodi,Chicken Braai Pack 2kg,Meat,2.0,120.29,EFT,,In-Store
+POS100407,2026/10/09,SR006,Shoprite Gqeberha North End,Dettol Soap 150g,personal care,5.0,14.62,Card,XS0091,In-Store
+POS100031,2026-06-19,SR003,Shoprite Pretoria Mamelodi,Ricoffy Coffee 250g,  Beverages ,3.0,55.54,Voucher,,In-Store
+POS100211,10/14/2026 14:16,SR002,shoprite johannesburg cbd,Rama Margarine 500g,Pantry Staples,2.0,34.07,EFT ,XS0102,In-Store
+POS100442,01/26/2026 08:51,SR006,Shoprite Gqeberha North End,Boerewors 1kg,meat,4.0,89.52,CASH,,In-Store
+POS100488,2026-01-18,SR006,Shoprite Gqeberha North End,Danone Yoghurt 1kg,  Dairy ,5.0,42.28,Cash,,In-Store
+POS100336,01/10/2026,SR004,Shoprite Cape Town Khayelitsha,Colgate Toothpaste 100ml,Personal Care,4.0,23.86,Card,XS0163,In-Store
+POS100509,07-May-2026,SR005,Shoprite Durban Umlazi,Sunlight Dish Liquid 750ml,household,4.0,32.72,SASSA Card,,In-Store
+POS100369,15-May-2026,SR003,SHOPRITE PRETORIA MAMELODI,Dettol Soap 150g,Personal Care,6.0,,Cash,XS0046,In-Store
+POS100583,2026-08-23,SR002,Shoprite Johannesburg CBD,Chicken Braai Pack 2kg,Meat,2.0,108.59,Voucher,XS0055,In-Store
+POS100285,24/08/2026,SR003,Shoprite Pretoria Mamelodi,Excella Sunflower Oil 2L,Pantry Staples,2.0,90.57,EFT,XS0027,In-Store
+POS100132,09/08/2026,SR005,Shoprite Durban Umlazi,Excella Sunflower Oil 2L,Pantry Staples,4.0,, Cash ,XS0155,In-Store
+POS100563,2026/08/21,SR003,shoprite pretoria mamelodi,Koo Baked Beans 410g,PANTRY STAPLES,2.0,16.29,Voucher,,In-Store
+POS100168,2026-02-01,SR005,Shoprite Durban Umlazi,Sasko White Bread 700g,bakery,1.0,18.06,Card,,In-Store
+POS100291,19-Jun-2026,SR002,Shoprite Johannesburg CBD,Ricoffy Coffee 250g,Beverages,500.0,59.43,sassa,,In-Store
+POS100257,04/23/2026 16:49,SR001,Shoprite Soweto Maponya,Rama Margarine 500g,Pantry Staples,3.0,32.66,Cash,XS0152,In-Store
+POS100098,2026-10-15,SR003,Shoprite Pretoria Mamelodi,Ace Maize Meal 5kg,Pantry Staples,2.0,67.46,Voucher,XS0185,In-Store
+POS100093,18-Aug-2026,SR006,Shoprite Gqeberha North End,Dettol Soap 150g,PERSONAL CARE,2.0,15.92,SASSA Card,,In-Store
+POS100293,15/03/2026,SR003,Shoprite Pretoria Mamelodi,Dettol Soap 150g,Personal Care,10.0,16.25,SASSA Card,XS0163,In-Store
+POS100061,2026-03-30,SR002,shoprite johannesburg cbd,Koo Baked Beans 410g,Pantry Staples,1.0,15.87,Card,XS0009,In-Store
+POS100164,20-Jan-2026,SR001,Shoprite Soweto Maponya,Colgate Toothpaste 100ml,PERSONAL CARE,4.0,24.44,EFT,XS0165,In-Store
+POS100108,2026-09-19,SR003,Shoprite Pretoria Mamelodi,Rooibos Tea 80s,beverages,1.0,0.0,Cash,XS0166,In-Store
+POS100552,2026/03/20,SR004,Shoprite Cape Town Khayelitsha,Sasko White Bread 700g,Bakery,10.0,,EFT,XS0127,In-Store
+POS100398,13/08/2026,SR002,SHOPRITE JOHANNESBURG CBD,Rooibos Tea 80s,Beverages,10.0,45.93,EFT,XS0011,In-Store
+POS100264,27/06/2026,SR001,Shoprite Soweto Maponya,Sunlight Dish Liquid 750ml,Household,1.0,35.03,Card,XS0187,In-Store
+POS100065,28-Oct-2026,SR005,Shoprite Durban Umlazi,Excella Sunflower Oil 2L,Pantry Staples,1.0,88.58,VOUCHER,,In-Store
+POS100595,03/03/2026 12:05,SR002,Shoprite Johannesburg CBD,Colgate Toothpaste 100ml,Personal Care,0.0,24.81,Card,,In-Store
+POS100490,2026-10-04,SR004,Shoprite Cape Town Khayelitsha,Sunlight Dish Liquid 750ml,Household,2.0,35.52,Cash,XS0138,In-Store
+POS100042,02/01/2026 10:31,SR001,Shoprite Soweto Maponya,Dettol Soap 150g,Personal Care,2.0,15.46,SASSA Card,XS0196,In-Store
+POS100372,10-Sep-2026,SR005,Shoprite Durban Umlazi,Albany Brown Bread 700g,Bakery,4.0,19.1,EFT,XS0057,In-Store
+POS100277,07/30/2026 11:30,SR005,Shoprite Durban Umlazi,Danone Yoghurt 1kg,Dairy,4.0,43.19,EFT,XS0104,In-Store
+POS100051,2026/11/12,SR004,Shoprite Cape Town Khayelitsha,Tastic Rice 2kg,Pantry Staples,3.0,54.73,EFT,XS0083,In-Store
+POS100081,2026/05/21,SR003,Shoprite Pretoria Mamelodi,Coca-Cola 2L,Beverages,1.0,30.08,SASSA Card,,In-Store
+POS100201,05/09/2026 11:12,SR003,Shoprite Pretoria Mamelodi,Dettol Soap 150g,personal care,,16.0,E.F.T,XS0102,In-Store
+POS100504,2026-04-01,SR004,Shoprite Cape Town Khayelitsha,Albany Brown Bread 700g,BAKERY,1.0,18.19,Voucher,,In-Store
+POS100131,14-Aug-2026,SR003,Shoprite Pretoria Mamelodi,Excella Sunflower Oil 2L,Pantry Staples,1.0,90.46,SASSA Card,,In-Store
+POS100079,01/05/2026 20:43,SR002,Shoprite Johannesburg CBD,Rama Margarine 500g,Pantry Staples,2.0,32.6,E.F.T,,In-Store
+POS100288,12-Sep-2026,SR005,Shoprite Durban Umlazi,Colgate Toothpaste 100ml,Personal Care,3.0,26.29,Cash,XS0147,In-Store
+POS100540,02-Nov-2026,SR004,shoprite cape town khayelitsha,Ricoffy Coffee 250g,  Beverages ,1.0,55.23,SASSA Card,XS0033,In-Store
+POS100393,2026-07-15,SR004,Shoprite Cape Town Khayelitsha,Clover Full Cream Milk 1L,Dairy,2.0,21.0,E.F.T,XS0009,In-Store
+POS100333,06/02/2026,SR002,SHOPRITE JOHANNESBURG CBD,Handy Andy 750ml,Household,4.0,31.36,sassa,XS0065,In-Store
+POS100513,17-Jul-2026,SR003,Shoprite Pretoria Mamelodi,Vaseline Lotion 400ml,  Personal Care ,3.0,42.75,Cash,XS0157,In-Store
+POS100183,22/04/2026,SR001,Shoprite Soweto Maponya,Clover Full Cream Milk 1L,Dairy,1.0,22.87,Voucher,XS0049,In-Store
+POS100299,2026-02-25,SR003,SHOPRITE PRETORIA MAMELODI,Handy Andy 750ml,HOUSEHOLD,3.0,30.12,Cash,XS0065,In-Store
+POS100512,01/13/2026 14:45,SR003,Shoprite Pretoria Mamelodi,Tastic Rice 2kg,Pantry Staples,3.0,53.92,Voucher,,In-Store
+POS100001,2026-03-13,SR006,Shoprite Gqeberha North End,Danone Yoghurt 1kg,Dairy,,39.64,Card,XS0024,In-Store
+POS100235,2026-10-28,SR002,  Shoprite Johannesburg CBD ,Sunlight Dish Liquid 750ml,HOUSEHOLD,6.0,35.15,Cash,XS0161,In-Store
+POS100279,27-Apr-2026,SR003,Shoprite Pretoria Mamelodi,Excella Sunflower Oil 2L,Pantry Staples,4.0,97.08,Cash,XS0107,In-Store
+POS100075,29-Aug-2026,SR002,Shoprite Johannesburg CBD,Dettol Soap 150g,Personal Care,5.0,16.42,Cash,,In-Store
+POS100592,2026-03-20,SR003,Shoprite Pretoria Mamelodi,Boerewors 1kg,Meat,5.0,86.92,EFT,XS0069,In-Store
+POS100570,04-Mar-2026,SR005,Shoprite Durban Umlazi,Excella Sunflower Oil 2L,Pantry Staples,2.0,86.71,voucher,,In-Store
+POS100225,22/04/2026,SR006,Shoprite Gqeberha North End,Ricoffy Coffee 250g,Beverages,5.0,58.8,Sassa card,XS0145,In-Store
+POS100059,2026-02-13,SR005,Shoprite Durban Umlazi,Albany Brown Bread 700g,Bakery,1.0,20.35,EFT,XS0199,In-Store
+POS100485,05-Apr-2026,SR006,Shoprite Gqeberha North End,Boerewors 1kg,Meat,4.0,87.98,Cash,,In-Store
+POS100408,07/31/2026 20:02,SR003,Shoprite Pretoria Mamelodi,Handy Andy 750ml,Household,10.0,28.95,EFT ,XS0197,In-Store
+POS100431,12/03/2026,SR006,shoprite gqeberha north end,Ricoffy Coffee 250g,Beverages,1.0,55.44,SASSA Card,,In-Store
+POS100507,2026/01/17,SR006,SHOPRITE GQEBERHA NORTH END,Ricoffy Coffee 250g,beverages,10.0,53.91,Card,XS0044,In-Store
+POS100126,05/04/2026 16:44,SR002,shoprite johannesburg cbd,Ace Maize Meal 5kg,Pantry Staples,1.0,61.76,EFT,XS0135,In-Store
+POS100516,2026/06/30,SR005,Shoprite Durban Umlazi,Koo Baked Beans 410g,  Pantry Staples ,4.0,,E.F.T,XS0129,In-Store
+POS100023,2026-03-09,SR005,Shoprite Durban Umlazi,Danone Yoghurt 1kg,Dairy,1.0,39.27,EFT ,,In-Store
+POS100280,2026/09/06,SR005,Shoprite Durban Umlazi,Clover Full Cream Milk 1L,Dairy,1.0,21.1,SASSA Card,XS0080,In-Store
+POS100415,16/09/2026,SR006,Shoprite Gqeberha North End,Colgate Toothpaste 100ml,Personal Care,10.0,26.56,VOUCHER,XS0147,In-Store
+POS100160,27-Jun-2026,SR002,Shoprite Johannesburg CBD,Coca-Cola 2L,beverages,1.0,30.6,Cash,XS0144,In-Store
+POS100307,2026-07-03,SR004,Shoprite Cape Town Khayelitsha,Boerewors 1kg,Meat,0.0,87.94,SASSA Card,,In-Store
+POS100546,2026-04-27,SR002,Shoprite Johannesburg CBD,Ricoffy Coffee 250g,  Beverages ,10.0,55.74,Voucher,XS0127,In-Store
+POS100182,2026-08-19,SR004,Shoprite Cape Town Khayelitsha,Rama Margarine 500g,Pantry Staples,1.0,32.97,Cash,XS0155,In-Store
+POS100279,27-Apr-2026,SR003,Shoprite Pretoria Mamelodi,Excella Sunflower Oil 2L,Pantry Staples,4.0,97.08,Cash,XS0107,In-Store
+POS100532,12/03/2026,SR006,Shoprite Gqeberha North End,Excella Sunflower Oil 2L,  Pantry Staples ,,92.99,Voucher,,In-Store
+POS100133,22-Jan-2026,SR006,Shoprite Gqeberha North End,Dettol Soap 150g,Personal Care,1.0,15.24,SASSA Card,,In-Store
+POS100112,2026-10-11,SR001,Shoprite Soweto Maponya,Chicken Braai Pack 2kg,Meat,2.0,-19.99,Voucher,XS0122,In-Store
+POS100191,17/10/2026,SR003,  Shoprite Pretoria Mamelodi ,Colgate Toothpaste 100ml,Personal Care,1.0,27.34,Sassa card,,In-Store
+POS100434,2026/05/06,SR001,Shoprite Soweto Maponya,Omo Washing Powder 2kg,Household,1.0,81.47,Cash,XS0162,In-Store
+POS100064,2026/05/20,SR004,Shoprite Cape Town Khayelitsha,Danone Yoghurt 1kg,DAIRY,2.0,39.81,SASSA,,In-Store
+POS100176,2026/10/06,SR002,Shoprite Johannesburg CBD,Sasko White Bread 700g,bakery,4.0,19.73,SASSA Card,XS0049,In-Store
+POS100403,11/25/2026 13:37,SR002,Shoprite Johannesburg CBD,Danone Yoghurt 1kg,Dairy,2.0,38.58,VOUCHER,XS0184,In-Store
+POS100388,2026-11-02,SR004,Shoprite Cape Town Khayelitsha,Sunlight Dish Liquid 750ml,household,1.0,35.13,EFT,XS0064,In-Store
+POS100405,2026-02-06,SR006,Shoprite Gqeberha North End,Albany Brown Bread 700g,Bakery,,18.8,CASH,XS0049,In-Store
+POS100366,04/10/2026 14:45,SR003,Shoprite Pretoria Mamelodi,Ricoffy Coffee 250g,  Beverages ,6.0,54.52,Voucher,XS0019,In-Store
+POS100535,2026/03/03,SR005,Shoprite Durban Umlazi,Dettol Soap 150g,PERSONAL CARE,5.0,15.65,Sassa card,XS0082,In-Store
+POS100499,2026-02-11,SR006,shoprite gqeberha north end,Chicken Braai Pack 2kg,MEAT,2.0,107.09,SASSA Card,,In-Store
+POS100186,10/24/2026 19:17,SR002,  Shoprite Johannesburg CBD ,Ace Maize Meal 5kg,pantry staples,1.0,67.13,voucher,XS0168,In-Store
+POS100370,04/04/2026,SR004,Shoprite Cape Town Khayelitsha,Rooibos Tea 80s,beverages,2.0,46.61,EFT,,In-Store
+POS100057,2026/01/24,SR002,  Shoprite Johannesburg CBD ,Coca-Cola 2L,Beverages,1.0,28.83,EFT,,In-Store
+POS100033,2026-07-06,SR001,Shoprite Soweto Maponya,Omo Washing Powder 2kg,Household,5.0,82.45,Card,XS0032,In-Store
+POS100317,09/16/2026 09:17,SR005,SHOPRITE DURBAN UMLAZI,Danone Yoghurt 1kg,Dairy,4.0,40.69,Voucher,XS0150,In-Store
+POS100166,2026/04/09,SR002,Shoprite Johannesburg CBD,Sasko White Bread 700g,Bakery,,19.22,Voucher,XS0023,In-Store
+POS100573,05/10/2026 16:25,SR006,  Shoprite Gqeberha North End ,Albany Brown Bread 700g,Bakery,3.0,20.29,card,XS0061,In-Store
+POS100197,07-Feb-2026,SR005,shoprite durban umlazi,Colgate Toothpaste 100ml,Personal Care,1.0,26.06,Card,,In-Store
+POS100568,29-Jan-2026,SR002,Shoprite Johannesburg CBD,Albany Brown Bread 700g,Bakery,6.0,19.42,Cash,XS0094,In-Store
+POS100017,08/05/2026,SR001,Shoprite Soweto Maponya,Danone Yoghurt 1kg,dairy,1.0,42.36,Cash,XS0020,In-Store
+POS100483,2026-01-07,SR003,Shoprite Pretoria Mamelodi,Handy Andy 750ml,Household,1.0,27.58, Cash ,XS0009,In-Store
+POS100273,2026-02-10,SR006,Shoprite Gqeberha North End,Sunlight Dish Liquid 750ml,Household,2.0,32.51,EFT,XS0159,In-Store
+POS100345,2026-07-06,SR003,Shoprite Pretoria Mamelodi,Ace Maize Meal 5kg,Pantry Staples,2.0,66.72,SASSA Card,XS0043,In-Store
+POS100006,03/25/2026 14:53,SR003,  Shoprite Pretoria Mamelodi ,Clover Full Cream Milk 1L,Dairy,3.0,20.97,Card,XS0084,In-Store
+POS100109,2026-11-05,SR002,shoprite johannesburg cbd,Rama Margarine 500g,Pantry Staples,1.0,32.61,Card,,In-Store
+POS100229,2026-03-09,SR001,shoprite soweto maponya,Sasko White Bread 700g,BAKERY,3.0,19.3,SASSA Card,XS0095,In-Store
+POS100428,2026-09-30,SR006,shoprite gqeberha north end,Boerewors 1kg,Meat,-3.0,89.78,voucher,,In-Store
+POS100127,2026-07-19,SR005,Shoprite Durban Umlazi,Omo Washing Powder 2kg,Household,4.0,82.08,cash,XS0018,In-Store
+POS100296,29/10/2026,SR002,SHOPRITE JOHANNESBURG CBD,Ricoffy Coffee 250g,BEVERAGES,1.0,53.09,Voucher,XS0134,In-Store
+POS100174,11/25/2026 19:26,SR004,Shoprite Cape Town Khayelitsha,Albany Brown Bread 700g,Bakery,1.0,18.55,Card,,In-Store
+POS100338,2026/04/19,SR001,shoprite soweto maponya,Coca-Cola 2L,beverages,1.0,29.7,EFT,XS0030,In-Store
+POS100019,2026/05/27,SR002,Shoprite Johannesburg CBD,Colgate Toothpaste 100ml,Personal Care,1.0,25.2,sassa,,In-Store
+POS100209,01/03/2026,SR003,Shoprite Pretoria Mamelodi,Sasko White Bread 700g,Bakery,2.0,17.89,Cash,XS0090,In-Store
+POS100028,2026/07/01,SR001,Shoprite Soweto Maponya,Ricoffy Coffee 250g,Beverages,1.0,54.3,Cash,XS0061,In-Store
+POS100304,29-May-2026,SR003,Shoprite Pretoria Mamelodi,Vaseline Lotion 400ml,PERSONAL CARE,1.0,48.23,Cash,,In-Store
+POS100187,24-Aug-2026,SR006,shoprite gqeberha north end,Rooibos Tea 80s,Beverages,1.0,46.14,SASSA Card,,In-Store
+POS100013,03/07/2026 18:15,SR004,Shoprite Cape Town Khayelitsha,Clover Full Cream Milk 1L,dairy,10.0,22.13,Card,XS0055,In-Store
+POS100009,11/02/2026 08:05,SR001,Shoprite Soweto Maponya,Danone Yoghurt 1kg,Dairy,1.0,38.95,SASSA Card,,In-Store
+POS100544,2026-10-24,SR006,Shoprite Gqeberha North End,Chicken Braai Pack 2kg,Meat,1.0,113.9,Cash,XS0194,In-Store
+POS100085,02/16/2026 20:29,SR006,SHOPRITE GQEBERHA NORTH END,Colgate Toothpaste 100ml,Personal Care,6.0,26.76,EFT,XS0173,In-Store
+POS100401,2026-05-03,SR002,Shoprite Johannesburg CBD,Sasko White Bread 700g,Bakery,3.0,18.07,VOUCHER,,In-Store
+POS100152,2026/08/22,SR001,Shoprite Soweto Maponya,Ace Maize Meal 5kg,pantry staples,3.0,69.58,Voucher,XS0101,In-Store
+POS100345,2026-07-06,SR003,Shoprite Pretoria Mamelodi,Ace Maize Meal 5kg,Pantry Staples,2.0,66.72,SASSA Card,XS0043,In-Store
+POS100246,31-Jul-2026,SR006,Shoprite Gqeberha North End,Excella Sunflower Oil 2L,Pantry Staples,1.0,97.93,Voucher,XS0164,In-Store
+POS100189,09/05/2026 18:15,SR004,SHOPRITE CAPE TOWN KHAYELITSHA,Ricoffy Coffee 250g,Beverages,1.0,57.5,Voucher,XS0185,In-Store
+POS100150,2026/01/27,SR006,shoprite gqeberha north end,Ricoffy Coffee 250g,Beverages,4.0,55.26,Sassa card,XS0141,In-Store
+POS100236,2026/02/12,SR006,Shoprite Gqeberha North End,Omo Washing Powder 2kg,household,4.0,81.07,sassa,XS0053,In-Store
+POS100275,2026/02/14,SR002,Shoprite Johannesburg CBD,Chicken Braai Pack 2kg,Meat,1.0,119.52,Cash,,In-Store
+POS100447,29/06/2026,SR002,SHOPRITE JOHANNESBURG CBD,Chicken Braai Pack 2kg,meat,,111.32,eft,XS0130,In-Store
+POS100550,10/31/2026 11:39,SR006,Shoprite Gqeberha North End,Sunlight Dish Liquid 750ml,Household,1.0,34.87,Voucher,,In-Store
+POS100274,19/04/2026,SR002,shoprite johannesburg cbd,Danone Yoghurt 1kg,Dairy,6.0,40.68,Card,XS0161,In-Store
+POS100423,2026/04/06,SR001,Shoprite Soweto Maponya,Rooibos Tea 80s,Beverages,2.0,44.69,Cash,XS0136,In-Store
+POS100283,2026-02-16,SR005,Shoprite Durban Umlazi,Handy Andy 750ml,household,500.0,28.25,EFT,,In-Store
+POS100398,13/08/2026,SR002,SHOPRITE JOHANNESBURG CBD,Rooibos Tea 80s,Beverages,10.0,45.93,EFT,XS0011,In-Store
+POS100241,08/30/2026 13:12,SR001,Shoprite Soweto Maponya,Albany Brown Bread 700g,bakery,5.0,18.08,Cash,XS0183,In-Store
+POS100582,04-Nov-2026,SR003,Shoprite Pretoria Mamelodi,Sunlight Dish Liquid 750ml,household,2.0,33.47,Credit Card,XS0068,In-Store
+POS100123,12-Mar-2026,SR003,Shoprite Pretoria Mamelodi,Danone Yoghurt 1kg,Dairy,4.0,41.89,Card,,In-Store
+POS100450,2026-10-12,SR001,shoprite soweto maponya,Omo Washing Powder 2kg,Household,1.0,,EFT,,In-Store
+POS100486,2026-05-12,SR003,  Shoprite Pretoria Mamelodi ,Dettol Soap 150g,PERSONAL CARE,3.0,15.74,eft,XS0068,In-Store
+POS100196,11/21/2026 11:39,SR005,Shoprite Durban Umlazi,Chicken Braai Pack 2kg,Meat,2.0,0.0,Cash,XS0175,In-Store
+POS100084,12-May-2026,SR005,Shoprite Durban Umlazi,Ricoffy Coffee 250g,Beverages,2.0,59.78,card,XS0058,In-Store
+POS100092,09-Mar-2026,SR005,,Excella Sunflower Oil 2L,pantry staples,4.0,86.97,CASH,XS0033,In-Store
+POS100598,2026-08-28,SR004,Shoprite Cape Town Khayelitsha,Omo Washing Powder 2kg,Household,3.0,82.29,eft,XS0077,In-Store
+POS100370,04/04/2026,SR004,Shoprite Cape Town Khayelitsha,Rooibos Tea 80s,beverages,2.0,46.61,EFT,,In-Store
+POS100287,2026/04/07,SR006,Shoprite Gqeberha North End,Rooibos Tea 80s,Beverages,5.0,42.52,EFT,,In-Store
+POS100329,19-Jun-2026,SR005,  Shoprite Durban Umlazi ,Colgate Toothpaste 100ml,Personal Care,1.0,24.57,Card,XS0144,In-Store
+POS100254,2026/09/13,SR002,Shoprite Johannesburg CBD,Albany Brown Bread 700g,BAKERY,3.0,19.8,E.F.T,XS0135,In-Store
+POS100214,2026/06/02,SR001,SHOPRITE SOWETO MAPONYA,Ricoffy Coffee 250g,beverages,2.0,56.02,CARD,XS0096,In-Store
+POS100266,2026/02/21,SR004,Shoprite Cape Town Khayelitsha,Sunlight Dish Liquid 750ml,Household,5.0,,sassa,,In-Store
+POS100585,2026/05/10,SR006,Shoprite Gqeberha North End,Chicken Braai Pack 2kg,Meat,3.0,117.85,Cash,XS0144,In-Store
+POS100523,10/22/2026 09:09,SR002,  Shoprite Johannesburg CBD ,Tastic Rice 2kg,pantry staples,1.0,47.8,EFT,XS0082,In-Store
+POS100315,26/03/2026,SR003,Shoprite Pretoria Mamelodi,Handy Andy 750ml,Household,2.0,30.59,Cash,XS0051,In-Store
+POS100385,2026/09/01,SR001,Shoprite Soweto Maponya,Albany Brown Bread 700g,Bakery,3.0,20.49,EFT ,XS0152,In-Store
+POS100375,04/05/2026 15:30,SR002,shoprite johannesburg cbd,Excella Sunflower Oil 2L,Pantry Staples,2.0,93.77,E.F.T,XS0047,In-Store
+POS100478,25/06/2026,SR002,Shoprite Johannesburg CBD,Sunlight Dish Liquid 750ml,Household,1.0,33.95,Cash,,In-Store
+POS100399,08/04/2026,SR004,Shoprite Cape Town Khayelitsha,Vaseline Lotion 400ml,Personal Care,2.0,46.4,SASSA Card,,In-Store
+POS100502,23/04/2026,SR005,  Shoprite Durban Umlazi ,Ricoffy Coffee 250g,beverages,5.0,60.38,Voucher,XS0122,In-Store
+POS100437,2026-03-25,SR006,SHOPRITE GQEBERHA NORTH END,Koo Baked Beans 410g,Pantry Staples,5.0,15.89,EFT,XS0182,In-Store
+POS100245,07/06/2026,SR003,Shoprite Pretoria Mamelodi,Sasko White Bread 700g,bakery,6.0,17.09,SASSA Card,XS0037,In-Store
+POS100234,2026-02-06,SR002,Shoprite Johannesburg CBD,Sunlight Dish Liquid 750ml,Household,2.0,32.53,VOUCHER,XS0175,In-Store
+POS100412,2026/09/07,SR006,Shoprite Gqeberha North End,Clover Full Cream Milk 1L,DAIRY,3.0,22.97,Card,XS0148,In-Store
+POS100347,07/18/2026 15:00,SR003,,Rama Margarine 500g,PANTRY STAPLES,1.0,32.36,EFT,XS0134,In-Store
+POS100195,14-Sep-2026,SR003,SHOPRITE PRETORIA MAMELODI,Colgate Toothpaste 100ml,Personal Care,4.0,24.27,Cash,XS0197,In-Store
+POS100220,02/03/2026,SR004,shoprite cape town khayelitsha,Excella Sunflower Oil 2L,Pantry Staples,1.0,96.52,SASSA Card,,In-Store
+POS100493,2026/07/19,SR002,Shoprite Johannesburg CBD,Sasko White Bread 700g,Bakery,3.0,18.69,SASSA Card,,In-Store
+POS100104,2026/04/23,SR003,SHOPRITE PRETORIA MAMELODI,Boerewors 1kg,meat,2.0,94.5,Cash,,In-Store
+POS100368,04-Sep-2026,SR003,SHOPRITE PRETORIA MAMELODI,Vaseline Lotion 400ml,Personal Care,3.0,48.79,Cash,XS0059,In-Store
+POS100320,11/10/2026,SR006,shoprite gqeberha north end,Omo Washing Powder 2kg,Household,1.0,84.41,E.F.T,,In-Store
+POS100579,2026-10-20,SR002,,Clover Full Cream Milk 1L,Dairy,2.0,21.0,SASSA Card,XS0023,In-Store
+POS100147,12/11/2026,SR004,Shoprite Cape Town Khayelitsha,Rama Margarine 500g,Pantry Staples,0.0,31.59,SASSA Card,,In-Store
+POS100120,09/15/2026 16:00,SR005,Shoprite Durban Umlazi,Vaseline Lotion 400ml,Personal Care,2.0,44.64,SASSA Card,XS0065,In-Store
+POS100273,2026-02-10,SR006,Shoprite Gqeberha North End,Sunlight Dish Liquid 750ml,Household,2.0,32.51,EFT,XS0159,In-Store
+POS100036,2026/02/13,SR006,Shoprite Gqeberha North End,Koo Baked Beans 410g,Pantry Staples,2.0,17.63,Credit Card,XS0058,In-Store
+POS100265,2026-06-29,SR003,Shoprite Pretoria Mamelodi,Vaseline Lotion 400ml,PERSONAL CARE,1.0,44.16,Cash,XS0043,In-Store
+POS100251,2026-03-04,SR002,Shoprite Johannesburg CBD,Danone Yoghurt 1kg,Dairy,2.0,42.81,Card,XS0162,In-Store
+POS100599,2026/02/09,SR002,SHOPRITE JOHANNESBURG CBD,Omo Washing Powder 2kg,Household,2.0,82.81,VOUCHER,XS0150,In-Store
+POS100205,04/05/2026,SR001,Shoprite Soweto Maponya,Dettol Soap 150g,Personal Care,3.0,14.55,EFT ,XS0103,In-Store
+POS100480,04/30/2026 13:28,SR004,Shoprite Cape Town Khayelitsha,Sunlight Dish Liquid 750ml,household,1.0,35.03,Voucher,XS0115,In-Store
+POS100177,09/01/2026,SR006,SHOPRITE GQEBERHA NORTH END,Danone Yoghurt 1kg,Dairy,1.0,,Voucher,XS0013,In-Store
+POS100334,07/28/2026 13:37,SR005,Shoprite Durban Umlazi,Clover Full Cream Milk 1L,Dairy,2.0,21.15,EFT ,XS0002,In-Store
+POS100514,2026-11-14,SR005,Shoprite Durban Umlazi,Boerewors 1kg,Meat,4.0,96.12,cash,XS0094,In-Store
+POS100456,02/03/2026,SR002,shoprite johannesburg cbd,Coca-Cola 2L,BEVERAGES,,27.93,SASSA Card,XS0027,In-Store
+POS100600,02/04/2026,SR001,Shoprite Soweto Maponya,Omo Washing Powder 2kg,HOUSEHOLD,1.0,84.88,SASSA Card,,In-Store
+POS100224,21-Aug-2026,SR001,Shoprite Soweto Maponya,Colgate Toothpaste 100ml,Personal Care,2.0,24.78,EFT,XS0118,In-Store
+POS100072,08/17/2026 16:11,SR005,Shoprite Durban Umlazi,Boerewors 1kg,Meat,10.0,92.1,Card,XS0083,In-Store
+POS100097,03/20/2026 18:43,SR001,SHOPRITE SOWETO MAPONYA,Rooibos Tea 80s,Beverages,2.0,45.13,eft,,In-Store
+POS100454,2026-03-09,SR003,Shoprite Pretoria Mamelodi,Ace Maize Meal 5kg,Pantry Staples,4.0,62.7,Voucher,XS0012,In-Store
+POS100498,01-Aug-2026,SR005,Shoprite Durban Umlazi,Tastic Rice 2kg,Pantry Staples,1.0,48.4,Card,XS0026,In-Store
+POS100479,18-Apr-2026,SR004,SHOPRITE CAPE TOWN KHAYELITSHA,Colgate Toothpaste 100ml,  Personal Care ,1.0,25.39,Card,XS0119,In-Store
+POS100489,19-Mar-2026,SR002,Shoprite Johannesburg CBD,Sasko White Bread 700g,Bakery,6.0,18.88,EFT,,In-Store
+POS100518,20-Jul-2026,SR001,Shoprite Soweto Maponya,Koo Baked Beans 410g,PANTRY STAPLES,5.0,16.8,cash,XS0128,In-Store
+POS100326,2026/04/06,SR002,SHOPRITE JOHANNESBURG CBD,Coca-Cola 2L,BEVERAGES,2.0,30.72, Cash ,XS0150,In-Store
+POS100584,2026/02/07,SR006,SHOPRITE GQEBERHA NORTH END,Colgate Toothpaste 100ml,Personal Care,3.0,26.5,E.F.T,,In-Store
+POS100373,2026/10/04,SR005,Shoprite Durban Umlazi,Ace Maize Meal 5kg,Pantry Staples,1.0,69.53,SASSA Card,XS0031,In-Store
+POS100555,2026-09-07,SR002,Shoprite Johannesburg CBD,Sunlight Dish Liquid 750ml,Household,2.0,32.89,SASSA Card,XS0121,In-Store
+POS100343,2026/02/08,SR002,Shoprite Johannesburg CBD,Handy Andy 750ml,Household,1.0,30.73,Cash,,In-Store
+POS100309,2026/09/23,SR006,SHOPRITE GQEBERHA NORTH END,Boerewors 1kg,Meat,1.0,98.39,E.F.T,XS0165,In-Store
+POS100054,17/02/2026,SR002,,Sunlight Dish Liquid 750ml,  Household ,-1.0,33.77,Cash,XS0142,In-Store
+POS100282,2026-09-16,SR001,Shoprite Soweto Maponya,Ricoffy Coffee 250g,  Beverages ,3.0,54.5,SASSA Card,XS0122,In-Store
+POS100371,2026-07-02,SR002,SHOPRITE JOHANNESBURG CBD,Rama Margarine 500g,PANTRY STAPLES,1.0,32.58,Voucher,XS0002,In-Store
+POS100402,2026/02/26,SR002,Shoprite Johannesburg CBD,Chicken Braai Pack 2kg,MEAT,1.0,111.25,EFT,XS0009,In-Store
+POS100004,10-Feb-2026,SR006,Shoprite Gqeberha North End,Vaseline Lotion 400ml,Personal Care,2.0,49.31,SASSA Card,XS0181,In-Store
+POS100440,08/11/2026,SR001,shoprite soweto maponya,Vaseline Lotion 400ml,Personal Care,2.0,46.11,Cash,XS0154,In-Store
+POS100462,2026/02/24,SR003,Shoprite Pretoria Mamelodi,Chicken Braai Pack 2kg,Meat,2.0,112.87,SASSA Card,XS0106,In-Store
+POS100510,09/16/2026 07:34,SR005,Shoprite Durban Umlazi,Sasko White Bread 700g,Bakery,,17.21,SASSA Card,,In-Store
+POS100135,11/06/2026 09:37,SR006,,Ricoffy Coffee 250g,Beverages,500.0,,Cash,XS0136,In-Store
+POS100016,2026-07-28,SR006,SHOPRITE GQEBERHA NORTH END,Boerewors 1kg,Meat,2.0,88.77,SASSA Card,XS0187,In-Store
+POS100069,03/05/2026,SR004,  Shoprite Cape Town Khayelitsha ,Sunlight Dish Liquid 750ml,HOUSEHOLD,-1.0,36.16,Voucher,XS0030,In-Store
+POS100074,2026-10-30,SR006,Shoprite Gqeberha North End,Ace Maize Meal 5kg,Pantry Staples,2.0,62.1,Voucher,XS0185,In-Store
+POS100045,04-Apr-2026,SR001,Shoprite Soweto Maponya,Clover Full Cream Milk 1L,dairy,3.0,20.85,SASSA,XS0108,In-Store
+POS100034,26-Jul-2026,SR006,Shoprite Gqeberha North End,Coca-Cola 2L,beverages,2.0,29.39,EFT,XS0192,In-Store
+POS100290,2026/05/13,SR006,Shoprite Gqeberha North End,Handy Andy 750ml,household,1.0,27.96,Card,XS0023,In-Store
+POS100181,03/15/2026 20:45,SR002,Shoprite Johannesburg CBD,Handy Andy 750ml,Household,2.0,31.23,EFT,XS0035,In-Store
+POS100472,2026-10-23,SR004,Shoprite Cape Town Khayelitsha,Rama Margarine 500g,Pantry Staples,3.0,32.67,Voucher,XS0124,In-Store
+POS100098,2026-10-15,SR003,Shoprite Pretoria Mamelodi,Ace Maize Meal 5kg,Pantry Staples,2.0,67.46,Voucher,XS0185,In-Store
+POS100597,2026/02/17,SR004,Shoprite Cape Town Khayelitsha,Ricoffy Coffee 250g,Beverages,3.0,55.82,Sassa card,,In-Store
+POS100335,2026/02/07,SR006,SHOPRITE GQEBERHA NORTH END,Chicken Braai Pack 2kg,Meat,,116.8,cash,XS0113,In-Store
+POS100056,2026/10/29,SR005,Shoprite Durban Umlazi,Tastic Rice 2kg,Pantry Staples,1.0,,EFT,XS0093,In-Store
+POS100355,2026/09/01,SR006,SHOPRITE GQEBERHA NORTH END,Dettol Soap 150g,Personal Care,4.0,15.6,Card,XS0124,In-Store
+POS100354,2026-11-02,SR003,shoprite pretoria mamelodi,Tastic Rice 2kg,Pantry Staples,3.0,50.06,sassa,XS0130,In-Store
+POS100313,04/16/2026 18:10,SR005,Shoprite Durban Umlazi,Chicken Braai Pack 2kg,Meat,3.0,119.18,voucher,,In-Store
+POS100128,2026-06-20,SR003,Shoprite Pretoria Mamelodi,Rama Margarine 500g,Pantry Staples,3.0,34.45,Voucher,,In-Store
+POS100184,06/11/2026,SR006,Shoprite Gqeberha North End,Danone Yoghurt 1kg,dairy,3.0,42.52,CARD,XS0137,In-Store
+POS100060,2026/08/08,SR005,Shoprite Durban Umlazi,Colgate Toothpaste 100ml,Personal Care,2.0,25.4,Voucher,,In-Store
+POS100497,2026/06/16,SR002,Shoprite Johannesburg CBD,Clover Full Cream Milk 1L,Dairy,,21.79,SASSA Card,XS0012,In-Store
+POS100566,27-Nov-2026,SR006,Shoprite Gqeberha North End,Koo Baked Beans 410g,pantry staples,4.0,16.33,eft,XS0063,In-Store
+POS100416,14/09/2026,SR006,Shoprite Gqeberha North End,Albany Brown Bread 700g,Bakery,,18.79,SASSA,XS0051,In-Store
+POS100267,07/02/2026,SR001,Shoprite Soweto Maponya,Coca-Cola 2L,beverages,1.0,27.69,cash,XS0158,In-Store
+POS100231,11/12/2026 18:43,SR006,Shoprite Gqeberha North End,Koo Baked Beans 410g,PANTRY STAPLES,3.0,16.04,sassa,XS0099,In-Store
+POS100121,22-Sep-2026,SR001,SHOPRITE SOWETO MAPONYA,Sunlight Dish Liquid 750ml,household,5.0,34.08,Cash,XS0112,In-Store
+POS100380,15-Jul-2026,SR006,Shoprite Gqeberha North End,Omo Washing Powder 2kg,Household,2.0,84.83,Cash,XS0087,In-Store
+POS100392,09/13/2026 13:20,SR002,Shoprite Johannesburg CBD,Sasko White Bread 700g,BAKERY,2.0,18.01,eft,XS0199,In-Store
+POS100005,04/30/2026 08:43,SR001,  Shoprite Soweto Maponya ,Albany Brown Bread 700g,Bakery,3.0,20.24, Cash ,XS0172,In-Store
+POS100310,28/01/2026,SR004,Shoprite Cape Town Khayelitsha,Ace Maize Meal 5kg,Pantry Staples,4.0,,Voucher,XS0193,In-Store
+POS100101,03/15/2026 16:39,SR003,SHOPRITE PRETORIA MAMELODI,Coca-Cola 2L,Beverages,5.0,28.06,Card,XS0136,In-Store
+POS100228,2026-02-16,SR006,SHOPRITE GQEBERHA NORTH END,Coca-Cola 2L,Beverages,3.0,29.76,sassa,XS0114,In-Store
+POS100038,02/24/2026 20:17,SR004,,Sunlight Dish Liquid 750ml,Household,2.0,32.07,Cash,XS0143,In-Store
+POS100073,01/23/2026 12:25,SR002,Shoprite Johannesburg CBD,Rama Margarine 500g,Pantry Staples,2.0,32.5,Sassa card,,In-Store
+POS100321,01-Mar-2026,SR002,Shoprite Johannesburg CBD,Tastic Rice 2kg,Pantry Staples,2.0,52.7,EFT,,In-Store
+POS100468,2026-02-26,SR001,shoprite soweto maponya,Sasko White Bread 700g,Bakery,3.0,19.31,E.F.T,,In-Store
+POS100044,26/03/2026,SR003,Shoprite Pretoria Mamelodi,Dettol Soap 150g,Personal Care,2.0,15.11,SASSA Card,XS0170,In-Store
+POS100481,19-Feb-2026,SR004,Shoprite Cape Town Khayelitsha,Rooibos Tea 80s,Beverages,6.0,45.24,Cash,,In-Store
+POS100130,2026-08-31,SR003,Shoprite Pretoria Mamelodi,Coca-Cola 2L,beverages,2.0,30.74,voucher,,In-Store
+POS100543,2026-06-29,SR001,shoprite soweto maponya,Chicken Braai Pack 2kg,Meat,1.0,119.36,CARD,XS0129,In-Store
+POS100155,14/07/2026,SR001,SHOPRITE SOWETO MAPONYA,Boerewors 1kg,Meat,2.0,92.57,voucher,XS0108,In-Store
+POS100581,11/09/2026,SR001,Shoprite Soweto Maponya,Sasko White Bread 700g,bakery,3.0,18.26,SASSA Card,,In-Store
+POS100471,2026/09/18,SR006,Shoprite Gqeberha North End,Chicken Braai Pack 2kg,Meat,6.0,114.77,SASSA,XS0148,In-Store
+POS100406,2026/10/13,SR002,Shoprite Johannesburg CBD,Omo Washing Powder 2kg,HOUSEHOLD,-3.0,82.83,Card,XS0118,In-Store
+POS100252,12/01/2026,SR006,Shoprite Gqeberha North End,Clover Full Cream Milk 1L,Dairy,2.0,21.25, Cash ,XS0119,In-Store
+POS100239,2026-03-02,SR003,Shoprite Pretoria Mamelodi,Tastic Rice 2kg,Pantry Staples,2.0,53.11,EFT,XS0148,In-Store
+POS100255,09/03/2026 16:17,SR002,Shoprite Johannesburg CBD,Handy Andy 750ml,Household,4.0,31.84,E.F.T,XS0082,In-Store
+POS100440,08/11/2026,SR001,shoprite soweto maponya,Vaseline Lotion 400ml,Personal Care,2.0,46.11,Cash,XS0154,In-Store
+POS100539,2026-10-10,SR005,Shoprite Durban Umlazi,Chicken Braai Pack 2kg,Meat,3.0,120.21,voucher,,In-Store
+POS100096,04/21/2026 14:20,SR005,Shoprite Durban Umlazi,Dettol Soap 150g,Personal Care,1.0,15.82,Voucher,XS0187,In-Store
+POS100359,05-Aug-2026,SR002,Shoprite Johannesburg CBD,Dettol Soap 150g,Personal Care,,14.81,voucher,XS0143,In-Store
+POS100432,02/03/2026 10:01,SR004,Shoprite Cape Town Khayelitsha,Rama Margarine 500g,Pantry Staples,3.0,36.23,Card,,In-Store
+POS100068,07/05/2026 17:37,SR001,,Handy Andy 750ml,Household,2.0,,voucher,,In-Store
+POS100346,03/16/2026 19:33,SR005,Shoprite Durban Umlazi,Ace Maize Meal 5kg,PANTRY STAPLES,2.0,0.0,Voucher,XS0068,In-Store
+POS100576,2026/08/04,SR001,Shoprite Soweto Maponya,Tastic Rice 2kg,Pantry Staples,3.0,51.29,eft,XS0048,In-Store
+POS100154,02-Nov-2026,SR005,Shoprite Durban Umlazi,Coca-Cola 2L,Beverages,4.0,29.64,Cash,XS0185,In-Store
+POS100012,05-Jul-2026,SR005,shoprite durban umlazi,Sasko White Bread 700g,  Bakery ,2.0,18.41,Cash,XS0188,In-Store
+POS100586,23/06/2026,SR001,SHOPRITE SOWETO MAPONYA,Boerewors 1kg,Meat,1.0,87.78,SASSA Card,XS0081,In-Store
+POS100240,13/09/2026,SR006,Shoprite Gqeberha North End,Clover Full Cream Milk 1L,  Dairy ,2.0,22.06,cash,XS0131,In-Store
+POS100167,08-May-2026,SR004,Shoprite Cape Town Khayelitsha,Danone Yoghurt 1kg,Dairy,1.0,38.83,E.F.T,XS0186,In-Store
+POS100312,2026-09-12,SR004,SHOPRITE CAPE TOWN KHAYELITSHA,Clover Full Cream Milk 1L,Dairy,500.0,,Cash,XS0024,In-Store
+POS100054,17/02/2026,SR002,,Sunlight Dish Liquid 750ml,  Household ,-1.0,33.77,Cash,XS0142,In-Store
+POS100088,03/08/2026,SR005,Shoprite Durban Umlazi,Ace Maize Meal 5kg,Pantry Staples,2.0,65.36,Voucher,XS0072,In-Store
+POS100050,2026-08-04,SR006,Shoprite Gqeberha North End,Ricoffy Coffee 250g,Beverages,1.0,57.58,Cash,XS0040,In-Store
+POS100396,2026/01/05,SR002,Shoprite Johannesburg CBD,Excella Sunflower Oil 2L,Pantry Staples,2.0,90.83,Card,XS0023,In-Store
+POS100421,23/01/2026,SR006,SHOPRITE GQEBERHA NORTH END,Sasko White Bread 700g,bakery,2.0,19.54,Voucher,XS0120,In-Store
+POS100212,19/07/2026,SR001,shoprite soweto maponya,Chicken Braai Pack 2kg,Meat,5.0,111.91,SASSA Card,XS0027,In-Store
+POS100308,02-Feb-2026,SR004,SHOPRITE CAPE TOWN KHAYELITSHA,Sunlight Dish Liquid 750ml,Household,1.0,33.38,Cash,,In-Store
+POS100303,2026-02-08,SR006,Shoprite Gqeberha North End,Sunlight Dish Liquid 750ml,Household,1.0,31.79,Voucher,,In-Store
+POS100526,2026-06-23,SR005,Shoprite Durban Umlazi,Ace Maize Meal 5kg,Pantry Staples,4.0,68.84,Sassa card,XS0007,In-Store
+POS100301,2026/09/12,SR005,shoprite durban umlazi,Chicken Braai Pack 2kg,  Meat ,1.0,106.37,Cash,XS0181,In-Store
+POS100596,09/20/2026 10:24,SR005,Shoprite Durban Umlazi,Ace Maize Meal 5kg,Pantry Staples,2.0,62.68,EFT ,XS0194,In-Store
+POS100537,06-Oct-2026,SR006,Shoprite Gqeberha North End,Tastic Rice 2kg,Pantry Staples,4.0,51.98,CARD,XS0149,In-Store
+POS100014,08/13/2026 15:49,SR005,shoprite durban umlazi,Koo Baked Beans 410g,pantry staples,,16.65,EFT ,XS0151,In-Store
+POS100426,04/05/2026,SR005,Shoprite Durban Umlazi,Chicken Braai Pack 2kg,  Meat ,5.0,115.82,SASSA Card,XS0034,In-Store
+POS100198,16-Aug-2026,SR003,SHOPRITE PRETORIA MAMELODI,Ricoffy Coffee 250g,BEVERAGES,1.0,52.28,EFT,XS0132,In-Store
+POS100018,08/01/2026,SR004,shoprite cape town khayelitsha,Handy Andy 750ml,Household,1.0,30.38,VOUCHER,,In-Store
+POS100506,12/08/2026,SR004,Shoprite Cape Town Khayelitsha,Rama Margarine 500g,Pantry Staples,1.0,34.24,CASH,XS0050,In-Store
+POS100332,2026-10-01,SR001,shoprite soweto maponya,Danone Yoghurt 1kg,Dairy,1.0,43.73,VOUCHER,,In-Store
+POS100351,10/30/2026 09:45,SR003,SHOPRITE PRETORIA MAMELODI,Danone Yoghurt 1kg,DAIRY,2.0,40.86,Card,XS0162,In-Store
+POS100460,29/08/2026,SR004,shoprite cape town khayelitsha,Coca-Cola 2L,Beverages,3.0,29.57,SASSA,XS0180,In-Store
+POS100142,2026/04/26,SR001,Shoprite Soweto Maponya,Omo Washing Powder 2kg,Household,1.0,,EFT ,,In-Store
+POS100572,03/16/2026 13:11,SR003,Shoprite Pretoria Mamelodi,Handy Andy 750ml,Household,2.0,30.51,EFT ,XS0190,In-Store
+POS100244,2026/04/11,SR006,Shoprite Gqeberha North End,Chicken Braai Pack 2kg,  Meat ,1.0,110.57,SASSA,XS0139,In-Store
+POS100226,02/20/2026 17:41,SR004,SHOPRITE CAPE TOWN KHAYELITSHA,Rooibos Tea 80s,Beverages,5.0,45.76,Cash,XS0110,In-Store
+POS100588,03/19/2026 16:29,SR005,SHOPRITE DURBAN UMLAZI,Rooibos Tea 80s,beverages,2.0,41.9,sassa,XS0042,In-Store
+POS100577,13-Apr-2026,SR006,  Shoprite Gqeberha North End ,Vaseline Lotion 400ml,PERSONAL CARE,4.0,43.66,Sassa card,,In-Store
+POS100319,23-Jul-2026,SR004,,Chicken Braai Pack 2kg,meat,5.0,117.07,EFT,,In-Store
+POS100561,21/10/2026,SR001,Shoprite Soweto Maponya,Handy Andy 750ml,Household,-3.0,28.69,EFT,XS0152,In-Store
+POS100037,2026-11-09,SR002,Shoprite Johannesburg CBD,Ace Maize Meal 5kg,Pantry Staples,1.0,64.13,SASSA Card,,In-Store
+POS100080,22/08/2026,SR005,Shoprite Durban Umlazi,Coca-Cola 2L,Beverages,3.0,28.37,E.F.T,XS0148,In-Store
+POS100025,16-Sep-2026,SR002,Shoprite Johannesburg CBD,Rooibos Tea 80s,Beverages,1.0,44.93,E.F.T,,In-Store
+POS100066,08/29/2026 12:56,SR002,Shoprite Johannesburg CBD,Boerewors 1kg,Meat,2.0,,Cash,XS0178,In-Store
+POS100115,2026-03-18,SR004,Shoprite Cape Town Khayelitsha,Coca-Cola 2L,beverages,1.0,30.17,VOUCHER,XS0182,In-Store
+POS100425,12/10/2026,SR003,shoprite pretoria mamelodi,Albany Brown Bread 700g,Bakery,3.0,20.54,Cash,XS0098,In-Store
+POS100223,2026/09/08,SR002,Shoprite Johannesburg CBD,Ace Maize Meal 5kg,Pantry Staples,3.0,69.82,sassa,XS0197,In-Store
+POS100409,2026-01-01,SR005,Shoprite Durban Umlazi,Excella Sunflower Oil 2L,Pantry Staples,2.0,91.6,SASSA Card,,In-Store
+POS100259,2026/01/29,SR004,shoprite cape town khayelitsha,Handy Andy 750ml,Household,1.0,99999.0,CASH,,In-Store
+POS100178,2026/01/29,SR002,Shoprite Johannesburg CBD,Albany Brown Bread 700g,bakery,2.0,18.71,Card,XS0148,In-Store
+POS100581,11/09/2026,SR001,Shoprite Soweto Maponya,Sasko White Bread 700g,bakery,3.0,18.26,SASSA Card,,In-Store
+POS100410,12-Jan-2026,SR003,Shoprite Pretoria Mamelodi,Sasko White Bread 700g,Bakery,1.0,17.69,EFT,XS0025,In-Store
+POS100505,2026-04-28,SR005,Shoprite Durban Umlazi,Boerewors 1kg,MEAT,1.0,88.17,EFT,,In-Store
+POS100232,27/11/2026,SR003,Shoprite Pretoria Mamelodi,Dettol Soap 150g,Personal Care,1.0,14.55,EFT,,In-Store
+POS100519,2026/08/02,SR002,Shoprite Johannesburg CBD,Koo Baked Beans 410g,Pantry Staples,2.0,17.22,EFT,,In-Store
+POS100367,2026/05/12,SR005,  Shoprite Durban Umlazi ,Coca-Cola 2L,Beverages,1.0,27.08,VOUCHER,,In-Store
+POS100446,2026-05-29,SR004,SHOPRITE CAPE TOWN KHAYELITSHA,Sunlight Dish Liquid 750ml,Household,4.0,35.71,Card,,In-Store
+POS100508,2026/03/29,SR003,Shoprite Pretoria Mamelodi,Rama Margarine 500g,PANTRY STAPLES,5.0,34.33,Voucher,XS0056,In-Store
+POS100491,07-Jul-2026,SR003,SHOPRITE PRETORIA MAMELODI,Rooibos Tea 80s,Beverages,3.0,43.42,Cash,XS0046,In-Store
+POS100105,03/31/2026 09:12,SR003,Shoprite Pretoria Mamelodi,Coca-Cola 2L,beverages,1.0,26.62,SASSA Card,XS0091,In-Store
+POS100517,2026/05/30,SR005,Shoprite Durban Umlazi,Danone Yoghurt 1kg,Dairy,2.0,41.18,Voucher,,In-Store
+POS100180,11/26/2026 18:27,SR002,Shoprite Johannesburg CBD,Dettol Soap 150g,  Personal Care ,2.0,14.35,EFT,XS0097,In-Store
+POS100046,2026-06-29,SR003,Shoprite Pretoria Mamelodi,Clover Full Cream Milk 1L,Dairy,2.0,22.83,Cash,,In-Store
+POS100192,23/11/2026,SR001,SHOPRITE SOWETO MAPONYA,Colgate Toothpaste 100ml,Personal Care,2.0,25.81,Cash,XS0025,In-Store
+POS100136,14/01/2026,SR003,Shoprite Pretoria Mamelodi,Colgate Toothpaste 100ml,Personal Care,1.0,24.79,Cash,XS0067,In-Store
+POS100203,22/10/2026,SR002,Shoprite Johannesburg CBD,Colgate Toothpaste 100ml,  Personal Care ,6.0,24.83,SASSA Card,XS0145,In-Store
+POS100473,2026-08-27,SR006,Shoprite Gqeberha North End,Clover Full Cream Milk 1L,Dairy,1.0,22.77,EFT ,,In-Store
+POS100353,30/08/2026,SR006,shoprite gqeberha north end,Coca-Cola 2L,Beverages,6.0,27.5,voucher,XS0131,In-Store
+POS100157,2026/09/30,SR004,Shoprite Cape Town Khayelitsha,Omo Washing Powder 2kg,Household,2.0,87.47,SASSA Card,XS0178,In-Store
+POS100444,31/07/2026,SR002,Shoprite Johannesburg CBD,Danone Yoghurt 1kg,Dairy,3.0,39.64,voucher,XS0177,In-Store
+POS100521,18-Oct-2026,SR006,shoprite gqeberha north end,Omo Washing Powder 2kg,  Household ,4.0,81.33,EFT,,In-Store
+POS100256,01/30/2026 20:48,SR005,Shoprite Durban Umlazi,Rama Margarine 500g,Pantry Staples,1.0,35.35,EFT,,In-Store
+POS100330,2026/11/25,SR006,,Sasko White Bread 700g,BAKERY,,18.02,Card,XS0030,In-Store
+POS100041,2026-06-13,SR004,shoprite cape town khayelitsha,Clover Full Cream Milk 1L,dairy,3.0,99999.0,EFT,,In-Store
+POS100349,27-Jul-2026,SR005,Shoprite Durban Umlazi,Excella Sunflower Oil 2L,Pantry Staples,2.0,97.74,Voucher,XS0036,In-Store
+POS100156,2026-08-30,SR002,Shoprite Johannesburg CBD,Dettol Soap 150g,Personal Care,3.0,99999.0,Voucher,,In-Store
+POS100463,16-Jul-2026,SR002,shoprite johannesburg cbd,Chicken Braai Pack 2kg,Meat,1.0,107.11,SASSA Card,,In-Store
+POS100318,30/03/2026,SR004,SHOPRITE CAPE TOWN KHAYELITSHA,Omo Washing Powder 2kg,Household,4.0,,Voucher,XS0099,In-Store
+POS100378,11/19/2026 08:38,SR001,Shoprite Soweto Maponya,Tastic Rice 2kg,  Pantry Staples ,1.0,53.59,Sassa card,,In-Store
+POS100100,2026/11/11,SR005,SHOPRITE DURBAN UMLAZI,Rama Margarine 500g,Pantry Staples,4.0,35.52,Voucher,XS0047,In-Store
+POS100070,18-Sep-2026,SR004,Shoprite Cape Town Khayelitsha,Danone Yoghurt 1kg,Dairy,3.0,38.91,EFT,XS0038,In-Store
+POS100438,14/07/2026,SR004,Shoprite Cape Town Khayelitsha,Omo Washing Powder 2kg,Household,3.0,77.91,Voucher,XS0038,In-Store
+POS100289,11/23/2026 20:23,SR002,Shoprite Johannesburg CBD,Rooibos Tea 80s,Beverages,3.0,42.27,Voucher,,In-Store
+POS100260,31/01/2026,SR003,Shoprite Pretoria Mamelodi,Tastic Rice 2kg,Pantry Staples,5.0,53.82,EFT,,In-Store
+POS100169,08/07/2026,SR006,shoprite gqeberha north end,Coca-Cola 2L,beverages,3.0,29.27,EFT ,,In-Store
+POS100248,2026-02-25,SR002,shoprite johannesburg cbd,Clover Full Cream Milk 1L,Dairy,6.0,20.85,Voucher,XS0198,In-Store
+POS100307,2026-07-03,SR004,Shoprite Cape Town Khayelitsha,Boerewors 1kg,Meat,0.0,87.94,SASSA Card,,In-Store
+POS100250,14/05/2026,SR002,SHOPRITE JOHANNESBURG CBD,Ricoffy Coffee 250g,Beverages,2.0,52.64,EFT,,In-Store
+POS100071,02/05/2026 11:42,SR004,Shoprite Cape Town Khayelitsha,Koo Baked Beans 410g,Pantry Staples,5.0,16.92,card,XS0077,In-Store
+POS100439,28/05/2026,SR002,SHOPRITE JOHANNESBURG CBD,Albany Brown Bread 700g,bakery,2.0,18.92,Sassa card,,In-Store
+POS100539,2026-10-10,SR005,Shoprite Durban Umlazi,Chicken Braai Pack 2kg,Meat,3.0,120.21,voucher,,In-Store
+POS100536,03-Aug-2026,SR004,SHOPRITE CAPE TOWN KHAYELITSHA,Ace Maize Meal 5kg,  Pantry Staples ,2.0,62.26,EFT,XS0050,In-Store
+POS100317,09/16/2026 09:17,SR005,SHOPRITE DURBAN UMLAZI,Danone Yoghurt 1kg,Dairy,4.0,40.69,Voucher,XS0150,In-Store
+POS100562,07-Aug-2026,SR003,Shoprite Pretoria Mamelodi,Excella Sunflower Oil 2L,Pantry Staples,1.0,96.31,SASSA,XS0139,In-Store
+POS100586,23/06/2026,SR001,SHOPRITE SOWETO MAPONYA,Boerewors 1kg,Meat,1.0,87.78,SASSA Card,XS0081,In-Store
+POS100125,2026-08-23,SR002,,Coca-Cola 2L,Beverages,-3.0,27.59,Voucher,XS0148,In-Store
+POS100091,18/06/2026,SR005,Shoprite Durban Umlazi,Koo Baked Beans 410g,Pantry Staples,2.0,17.68,Credit Card,,In-Store
+POS100524,2026-10-01,SR003,Shoprite Pretoria Mamelodi,Ace Maize Meal 5kg,Pantry Staples,2.0,67.0,Card,XS0118,In-Store
+POS100111,2026-08-20,SR005,Shoprite Durban Umlazi,Albany Brown Bread 700g,  Bakery ,2.0,18.25,SASSA Card,,In-Store
+POS100422,25-Feb-2026,SR006,Shoprite Gqeberha North End,Sasko White Bread 700g,Bakery,1.0,18.87,E.F.T,XS0182,In-Store
+POS100556,2026/05/15,SR004,Shoprite Cape Town Khayelitsha,Handy Andy 750ml,Household,5.0,29.74,SASSA,XS0008,In-Store
+POS100139,05/02/2026 20:29,SR005,SHOPRITE DURBAN UMLAZI,Rama Margarine 500g,Pantry Staples,1.0,32.34,Credit Card,XS0023,In-Store
+POS100590,2026/04/03,SR002,Shoprite Johannesburg CBD,Danone Yoghurt 1kg,Dairy,1.0,39.21,EFT,XS0002,In-Store
+POS100515,04/02/2026,SR004,shoprite cape town khayelitsha,Chicken Braai Pack 2kg,Meat,1.0,,Voucher,XS0189,In-Store
+POS100476,16-Nov-2026,SR004,Shoprite Cape Town Khayelitsha,Boerewors 1kg,meat,1.0,86.19,E.F.T,XS0158,In-Store
+POS100194,09/02/2026,SR001,Shoprite Soweto Maponya,Koo Baked Beans 410g,Pantry Staples,2.0,17.53,SASSA Card,XS0139,In-Store
+POS100541,03/08/2026 08:20,SR006,Shoprite Gqeberha North End,Ace Maize Meal 5kg,Pantry Staples,3.0,64.74,Card,,In-Store
+POS100138,05-Oct-2026,SR006,Shoprite Gqeberha North End,Rooibos Tea 80s,Beverages,3.0,45.42,Voucher,XS0093,In-Store
+POS100557,14-Jan-2026,SR005,Shoprite Durban Umlazi,Albany Brown Bread 700g,Bakery,1.0,19.08,Voucher,XS0015,In-Store
+POS100357,20/02/2026,SR004,  Shoprite Cape Town Khayelitsha ,Ricoffy Coffee 250g,Beverages,2.0,58.36,Voucher,XS0154,In-Store
+POS100390,04-Apr-2026,SR003,SHOPRITE PRETORIA MAMELODI,Handy Andy 750ml,Household,4.0,29.34,Cash,,In-Store
+POS100053,2026/10/12,SR003,Shoprite Pretoria Mamelodi,Excella Sunflower Oil 2L,PANTRY STAPLES,5.0,99999.0,EFT,XS0195,In-Store
+POS100496,2026-03-29,SR001,Shoprite Soweto Maponya,Coca-Cola 2L,BEVERAGES,4.0,27.0,Voucher,,In-Store
+POS100089,05-Jul-2026,SR001,Shoprite Soweto Maponya,Ricoffy Coffee 250g,Beverages,1.0,55.91,Card,XS0032,In-Store
+POS100575,09/09/2026 15:02,SR006,Shoprite Gqeberha North End,Dettol Soap 150g,Personal Care,4.0,14.86,Cash,,In-Store
+POS100190,2026-04-02,SR003,Shoprite Pretoria Mamelodi,Handy Andy 750ml,  Household ,10.0,27.62,SASSA Card,XS0091,In-Store
+POS100035,05/06/2026,SR002,Shoprite Johannesburg CBD,Chicken Braai Pack 2kg,Meat,2.0,111.19,Cash,XS0114,In-Store
+POS100061,2026-03-30,SR002,shoprite johannesburg cbd,Koo Baked Beans 410g,Pantry Staples,1.0,15.87,Card,XS0009,In-Store
+POS100302,04/09/2026,SR004,SHOPRITE CAPE TOWN KHAYELITSHA,Coca-Cola 2L,Beverages,1.0,28.89,Card,,In-Store
+POS100292,09/14/2026 09:02,SR005,,Boerewors 1kg,Meat,6.0,86.45,Card,XS0052,In-Store
+POS100222,02/18/2026 09:18,SR003,Shoprite Pretoria Mamelodi,Coca-Cola 2L,Beverages,2.0,,Voucher,XS0034,In-Store
+POS100202,2026/06/21,SR003,shoprite pretoria mamelodi,Chicken Braai Pack 2kg,Meat,,118.72,SASSA Card,XS0081,In-Store
+POS100095,2026/11/21,SR003,Shoprite Pretoria Mamelodi,Chicken Braai Pack 2kg,Meat,1.0,106.57,Voucher,XS0130,In-Store
+POS100387,2026/01/06,SR004,Shoprite Cape Town Khayelitsha,Coca-Cola 2L,Beverages,2.0,27.68,E.F.T,XS0177,In-Store
+POS100188,2026-01-25,SR005,Shoprite Durban Umlazi,Albany Brown Bread 700g,Bakery,2.0,20.43,CASH,XS0130,In-Store
+POS100030,2026-04-27,SR002,Shoprite Johannesburg CBD,Koo Baked Beans 410g,Pantry Staples,4.0,16.8,eft,,In-Store
+POS100133,22-Jan-2026,SR006,Shoprite Gqeberha North End,Dettol Soap 150g,Personal Care,1.0,15.24,SASSA Card,,In-Store
+POS100002,07/10/2026,SR002,Shoprite Johannesburg CBD,Rama Margarine 500g,  Pantry Staples ,2.0,31.47,Card,,In-Store
+POS100094,02/01/2026 15:10,SR001,Shoprite Soweto Maponya,Omo Washing Powder 2kg,HOUSEHOLD,1.0,83.71,Cash,XS0021,In-Store
+POS100569,2026/05/01,SR006,Shoprite Gqeberha North End,Clover Full Cream Milk 1L,Dairy,2.0,23.12,Card,,In-Store
+POS100482,20/07/2026,SR003,Shoprite Pretoria Mamelodi,Excella Sunflower Oil 2L,Pantry Staples,1.0,86.82,VOUCHER,XS0047,In-Store
+POS100114,2026/06/23,SR002,SHOPRITE JOHANNESBURG CBD,Ricoffy Coffee 250g,Beverages,2.0,54.57,SASSA,XS0174,In-Store
+POS100243,2026-06-09,SR001,Shoprite Soweto Maponya,Colgate Toothpaste 100ml,PERSONAL CARE,1.0,25.48,EFT ,,In-Store
+POS100328,12/06/2026,SR003,Shoprite Pretoria Mamelodi,Sunlight Dish Liquid 750ml,Household,4.0,34.06,Cash,XS0140,In-Store
+POS100429,19/03/2026,SR004,SHOPRITE CAPE TOWN KHAYELITSHA,Dettol Soap 150g,personal care,1.0,15.92,EFT,XS0069,In-Store
+POS100242,2026/05/19,SR006,Shoprite Gqeberha North End,Dettol Soap 150g,Personal Care,1.0,14.8,EFT,XS0133,In-Store
+POS100204,01/14/2026 19:24,SR002,Shoprite Johannesburg CBD,Boerewors 1kg,meat,10.0,87.92,Voucher,,In-Store
+POS100219,10/07/2026 10:43,SR003,SHOPRITE PRETORIA MAMELODI,Handy Andy 750ml,Household,4.0,27.72,SASSA Card,XS0009,In-Store
+POS100269,20-Mar-2026,SR002,SHOPRITE JOHANNESBURG CBD,Danone Yoghurt 1kg,DAIRY,,41.42,SASSA Card,XS0123,In-Store
+POS100571,14-Aug-2026,SR002,Shoprite Johannesburg CBD,Ace Maize Meal 5kg,PANTRY STAPLES,1.0,63.83,EFT,XS0029,In-Store
+POS100022,16/05/2026,SR003,Shoprite Pretoria Mamelodi,Excella Sunflower Oil 2L,  Pantry Staples ,1.0,95.16,card,XS0160,In-Store
+POS100238,03/03/2026,SR001,Shoprite Soweto Maponya,Vaseline Lotion 400ml,personal care,3.0,43.11,Card,XS0185,In-Store
+POS100063,2026-03-14,SR004,shoprite cape town khayelitsha,Danone Yoghurt 1kg,  Dairy ,2.0,41.88,EFT,XS0074,In-Store
+POS100027,10/10/2026 09:31,SR006,shoprite gqeberha north end,Ace Maize Meal 5kg,  Pantry Staples ,2.0,69.88,Voucher,,In-Store
+POS100389,05/08/2026,SR002,Shoprite Johannesburg CBD,Colgate Toothpaste 100ml,Personal Care,4.0,24.57,Cash,XS0070,In-Store
+POS100078,2026-03-29,SR004,Shoprite Cape Town Khayelitsha,Ace Maize Meal 5kg,Pantry Staples,1.0,65.76,Card,XS0150,In-Store
+POS100140,09/27/2026 14:00,SR001,Shoprite Soweto Maponya,Coca-Cola 2L,BEVERAGES,2.0,29.6,SASSA Card,XS0116,In-Store
+POS100230,25/11/2026,SR003,SHOPRITE PRETORIA MAMELODI,Ace Maize Meal 5kg,Pantry Staples,2.0,69.67,Card,XS0090,In-Store
+POS100386,2026/08/11,SR005,  Shoprite Durban Umlazi ,Vaseline Lotion 400ml,Personal Care,3.0,47.03,Voucher,,In-Store
+POS100525,19-Jun-2026,SR003,Shoprite Pretoria Mamelodi,Ace Maize Meal 5kg,  Pantry Staples ,1.0,68.94,Voucher,,In-Store
+POS100547,09/10/2026 08:58,SR003,  Shoprite Pretoria Mamelodi ,Coca-Cola 2L,Beverages,2.0,,E.F.T,XS0105,In-Store
+POS100565,04-May-2026,SR006,Shoprite Gqeberha North End,Albany Brown Bread 700g,Bakery,2.0,19.08,Card,,In-Store
+POS100552,2026/03/20,SR004,Shoprite Cape Town Khayelitsha,Sasko White Bread 700g,Bakery,10.0,,EFT,XS0127,In-Store
+POS100306,04/08/2026,SR004,SHOPRITE CAPE TOWN KHAYELITSHA,Vaseline Lotion 400ml,Personal Care,1.0,45.34,sassa,XS0152,In-Store
+POS100553,14-May-2026,SR004,,Koo Baked Beans 410g,Pantry Staples,1.0,16.9,voucher,,In-Store
+POS100024,23-Feb-2026,SR005,SHOPRITE DURBAN UMLAZI,Omo Washing Powder 2kg,HOUSEHOLD,,85.79,EFT,XS0155,In-Store
+POS100172,29/01/2026,SR006,Shoprite Gqeberha North End,Boerewors 1kg,Meat,2.0,97.62,SASSA,XS0079,In-Store
+POS100263,18/10/2026,SR006,Shoprite Gqeberha North End,Sasko White Bread 700g,Bakery,6.0,19.65,SASSA Card,XS0145,In-Store
+POS100567,19/01/2026,SR003,  Shoprite Pretoria Mamelodi ,Vaseline Lotion 400ml,PERSONAL CARE,2.0,49.43,SASSA Card,XS0141,In-Store
+POS100344,30/08/2026,SR002,Shoprite Johannesburg CBD,Albany Brown Bread 700g,bakery,2.0,19.59,Voucher,,In-Store
+POS100337,2026/01/06,SR002,shoprite johannesburg cbd,Coca-Cola 2L,BEVERAGES,3.0,30.43,EFT,XS0141,In-Store
+POS100043,2026/07/19,SR005,Shoprite Durban Umlazi,Colgate Toothpaste 100ml,Personal Care,2.0,27.27,EFT,XS0057,In-Store
+POS100107,24-Aug-2026,SR004,SHOPRITE CAPE TOWN KHAYELITSHA,Sasko White Bread 700g,Bakery,6.0,17.55,VOUCHER,XS0102,In-Store
+POS100213,05/15/2026 18:26,SR005,Shoprite Durban Umlazi,Tastic Rice 2kg,Pantry Staples,2.0,-19.99,Cash,XS0151,In-Store
+POS100548,2026-07-08,SR003,Shoprite Pretoria Mamelodi,Dettol Soap 150g,Personal Care,-1.0,14.4,SASSA,XS0174,In-Store
+POS100052,10/19/2026 17:24,SR002,Shoprite Johannesburg CBD,Clover Full Cream Milk 1L,Dairy,1.0,21.87,SASSA,XS0067,In-Store
+POS100501,2026-06-28,SR004,Shoprite Cape Town Khayelitsha,Chicken Braai Pack 2kg,meat,6.0,114.84,EFT,,In-Store
+POS100300,2026-06-04,SR004,Shoprite Cape Town Khayelitsha,Ace Maize Meal 5kg,  Pantry Staples ,1.0,68.43,Cash,XS0027,In-Store
+POS100143,15/09/2026,SR003,Shoprite Pretoria Mamelodi,Ace Maize Meal 5kg,Pantry Staples,3.0,67.73, Cash ,,In-Store
+POS100487,09/11/2026,SR002,Shoprite Johannesburg CBD,Vaseline Lotion 400ml,PERSONAL CARE,1.0,49.35,Card,XS0158,In-Store
+POS100400,01-Jun-2026,SR005,Shoprite Durban Umlazi,Handy Andy 750ml,Household,1.0,29.85,SASSA Card,XS0188,In-Store
+POS100039,14-Oct-2026,SR002,Shoprite Johannesburg CBD,Danone Yoghurt 1kg,Dairy,2.0,42.8,Voucher,,In-Store
+POS100340,2026/02/21,SR004,SHOPRITE CAPE TOWN KHAYELITSHA,Rooibos Tea 80s,beverages,2.0,45.17,Card,XS0169,In-Store
+POS100083,06/07/2026,SR006,SHOPRITE GQEBERHA NORTH END,Albany Brown Bread 700g,  Bakery ,1.0,19.3,Voucher,XS0034,In-Store
+POS100542,10/31/2026 08:00,SR001,SHOPRITE SOWETO MAPONYA,Koo Baked Beans 410g,  Pantry Staples ,1.0,17.63,voucher,,In-Store
+POS100117,26/04/2026,SR002,SHOPRITE JOHANNESBURG CBD,Koo Baked Beans 410g,Pantry Staples,1.0,17.56,card,XS0197,In-Store
+POS100497,2026/06/16,SR002,Shoprite Johannesburg CBD,Clover Full Cream Milk 1L,Dairy,,21.79,SASSA Card,XS0012,In-Store
+POS100469,01/09/2026,SR004,Shoprite Cape Town Khayelitsha,Colgate Toothpaste 100ml,Personal Care,2.0,24.53,Card,XS0172,In-Store
+POS100258,18/10/2026,SR003,Shoprite Pretoria Mamelodi,Ricoffy Coffee 250g,beverages,5.0,52.47,EFT,,In-Store
+POS100430,2026-01-14,SR005,Shoprite Durban Umlazi,Boerewors 1kg,Meat,3.0,93.54,Card,XS0183,In-Store
+POS100360,07-Jun-2026,SR004,Shoprite Cape Town Khayelitsha,Tastic Rice 2kg,Pantry Staples,2.0,51.65,EFT ,XS0059,In-Store
+POS100262,2026/07/02,SR004,Shoprite Cape Town Khayelitsha,Rooibos Tea 80s,Beverages,1.0,47.09,Voucher,XS0046,In-Store
+POS100149,11/02/2026 18:09,SR002,  Shoprite Johannesburg CBD ,Boerewors 1kg,MEAT,2.0,86.17,sassa,,In-Store
+POS100391,2026-01-12,SR004,  Shoprite Cape Town Khayelitsha ,Koo Baked Beans 410g,pantry staples,-3.0,16.04,Voucher,XS0024,In-Store
+POS100129,03/11/2026 08:04,SR006,SHOPRITE GQEBERHA NORTH END,Vaseline Lotion 400ml,personal care,10.0,45.97,Card,,In-Store
+POS100087,29/07/2026,SR002,SHOPRITE JOHANNESBURG CBD,Clover Full Cream Milk 1L,DAIRY,3.0,21.91,EFT,XS0061,In-Store
+POS100146,26/06/2026,SR002,Shoprite Johannesburg CBD,Rooibos Tea 80s,Beverages,3.0,42.86,eft,XS0069,In-Store
+POS100165,28/08/2026,SR005,Shoprite Durban Umlazi,Omo Washing Powder 2kg,Household,2.0,87.25,Voucher,XS0184,In-Store
+POS100278,22/07/2026,SR002,SHOPRITE JOHANNESBURG CBD,Chicken Braai Pack 2kg,Meat,3.0,115.93, Cash ,XS0078,In-Store
+POS100417,02/06/2026 11:32,SR005,Shoprite Durban Umlazi,Chicken Braai Pack 2kg,Meat,10.0,113.14,Card,XS0090,In-Store
+POS100217,08/01/2026 19:07,SR005,Shoprite Durban Umlazi,Omo Washing Powder 2kg,HOUSEHOLD,3.0,80.9,sassa,XS0071,In-Store
+POS100237,06/08/2026 18:55,SR002,Shoprite Johannesburg CBD,Handy Andy 750ml,Household,1.0,30.09,cash,,In-Store
+POS100058,2026-06-24,SR001,  Shoprite Soweto Maponya ,Sasko White Bread 700g,Bakery,2.0,18.36,sassa,XS0019,In-Store
+POS100503,27-Nov-2026,SR004,shoprite cape town khayelitsha,Tastic Rice 2kg,  Pantry Staples ,1.0,54.41,Cash,,In-Store
+POS100199,02-Nov-2026,SR004,Shoprite Cape Town Khayelitsha,Danone Yoghurt 1kg,DAIRY,1.0,40.11,Cash,,In-Store
+POS100322,2026-09-25,SR006,Shoprite Gqeberha North End,Handy Andy 750ml,HOUSEHOLD,1.0,, Cash ,,In-Store
+POS100418,2026/03/28,SR002,Shoprite Johannesburg CBD,Rooibos Tea 80s,Beverages,1.0,45.07,EFT,XS0060,In-Store
+POS100389,05/08/2026,SR002,Shoprite Johannesburg CBD,Colgate Toothpaste 100ml,Personal Care,4.0,24.57,Cash,XS0070,In-Store
+POS100077,16-Aug-2026,SR006,Shoprite Gqeberha North End,Clover Full Cream Milk 1L,DAIRY,2.0,20.73,Cash,XS0096,In-Store
+POS100040,01-Sep-2026,SR005,Shoprite Durban Umlazi,Dettol Soap 150g,Personal Care,4.0,15.47,Card,XS0071,In-Store
+POS100436,2026/10/27,SR004,shoprite cape town khayelitsha,Vaseline Lotion 400ml,Personal Care,1.0,46.12,Card,XS0152,In-Store
+POS100500,09/25/2026 14:41,SR004,shoprite cape town khayelitsha,Sunlight Dish Liquid 750ml,household,3.0,32.36,EFT,XS0184,In-Store
+POS100374,2026/04/18,SR006,SHOPRITE GQEBERHA NORTH END,Omo Washing Powder 2kg,Household,2.0,84.26,Cash,XS0068,In-Store
+POS100210,2026-02-04,SR004,Shoprite Cape Town Khayelitsha,Danone Yoghurt 1kg,DAIRY,2.0,42.17,EFT,XS0174,In-Store
+POS100449,09/04/2026 09:39,SR006,Shoprite Gqeberha North End,Sunlight Dish Liquid 750ml,Household,5.0,35.29,Card,,In-Store
+POS100530,15/08/2026,SR001,Shoprite Soweto Maponya,Koo Baked Beans 410g,Pantry Staples,3.0,0.0,SASSA Card,,In-Store
+POS100593,2026/08/20,SR005,shoprite durban umlazi,Sasko White Bread 700g,Bakery,1.0,17.21,Voucher,XS0015,In-Store
+POS100553,14-May-2026,SR004,,Koo Baked Beans 410g,Pantry Staples,1.0,16.9,voucher,,In-Store
+POS100048,2026-02-25,SR006,Shoprite Gqeberha North End,Danone Yoghurt 1kg,Dairy,4.0,38.97,EFT,XS0184,In-Store
+POS100276,01/08/2026,SR001,Shoprite Soweto Maponya,Chicken Braai Pack 2kg,Meat,2.0,117.39,Cash,XS0028,In-Store
+POS100458,2026-07-16,SR002,,Sasko White Bread 700g,bakery,2.0,18.91,Cash,XS0177,In-Store
+POS100338,2026/04/19,SR001,shoprite soweto maponya,Coca-Cola 2L,beverages,1.0,29.7,EFT,XS0030,In-Store
+POS100466,09/30/2026 11:58,SR005,Shoprite Durban Umlazi,Sasko White Bread 700g,Bakery,4.0,0.0,SASSA,XS0174,In-Store
+POS100284,2026-09-20,SR002,Shoprite Johannesburg CBD,Rama Margarine 500g,pantry staples,3.0,32.67,sassa,XS0156,In-Store
+POS100471,2026/09/18,SR006,Shoprite Gqeberha North End,Chicken Braai Pack 2kg,Meat,6.0,114.77,SASSA,XS0148,In-Store
+POS100397,2026-11-17,SR002,Shoprite Johannesburg CBD,Tastic Rice 2kg,pantry staples,2.0,,EFT,XS0125,In-Store
+POS100179,24-Apr-2026,SR005,  Shoprite Durban Umlazi ,Rooibos Tea 80s,Beverages,1.0,46.49,Voucher,,In-Store
+POS100558,2026-02-13,SR006,Shoprite Gqeberha North End,Rama Margarine 500g,PANTRY STAPLES,1.0,34.55,VOUCHER,XS0169,In-Store
+POS100443,06/15/2026 13:17,SR006,Shoprite Gqeberha North End,Boerewors 1kg,Meat,2.0,85.97,EFT,XS0121,In-Store
+POS100331,2026/07/11,SR004,Shoprite Cape Town Khayelitsha,Excella Sunflower Oil 2L,PANTRY STAPLES,2.0,89.31,Voucher,XS0132,In-Store
+POS100461,2026-09-07,SR006,Shoprite Gqeberha North End,Rooibos Tea 80s,Beverages,4.0,46.53,SASSA Card,XS0197,In-Store
+POS100475,2026-05-29,SR005,Shoprite Durban Umlazi,Rooibos Tea 80s,Beverages,2.0,47.03,EFT ,XS0162,In-Store
+POS100559,2026-08-29,SR004,Shoprite Cape Town Khayelitsha,Boerewors 1kg,Meat,2.0,91.18,cash,,In-Store
+POS100580,07/25/2026 17:32,SR004,,Koo Baked Beans 410g,pantry staples,1.0,17.77,Cash,XS0146,In-Store
+POS100554,2026-08-24,SR001,shoprite soweto maponya,Colgate Toothpaste 100ml,Personal Care,2.0,26.94,SASSA Card,,In-Store
+POS100356,08/09/2026 15:54,SR006,Shoprite Gqeberha North End,Ace Maize Meal 5kg,PANTRY STAPLES,5.0,67.0,Cash,XS0124,In-Store
+POS100244,2026/04/11,SR006,Shoprite Gqeberha North End,Chicken Braai Pack 2kg,  Meat ,1.0,110.57,SASSA,XS0139,In-Store
+POS100286,2026/10/15,SR001,Shoprite Soweto Maponya,Omo Washing Powder 2kg,  Household ,10.0,87.59,eft,XS0071,In-Store
+POS100379,2026/04/12,SR003,Shoprite Pretoria Mamelodi,Ricoffy Coffee 250g,Beverages,1.0,53.24,Voucher,XS0084,In-Store
+POS100102,09-Jun-2026,SR002,Shoprite Johannesburg CBD,Colgate Toothpaste 100ml,Personal Care,2.0,25.02,eft,XS0194,In-Store
+POS100363,11/24/2026 15:26,SR003,SHOPRITE PRETORIA MAMELODI,Chicken Braai Pack 2kg,Meat,1.0,117.25,Card,XS0050,In-Store
+POS100324,01/25/2026 13:30,SR005,Shoprite Durban Umlazi,Colgate Toothpaste 100ml,Personal Care,1.0,26.68,EFT,,In-Store
+POS100522,2026/11/13,SR001,  Shoprite Soweto Maponya ,Ace Maize Meal 5kg,Pantry Staples,2.0,66.19,Card,XS0171,In-Store
+POS100545,09/16/2026 19:04,SR005,Shoprite Durban Umlazi,Sasko White Bread 700g,Bakery,10.0,17.36,Card,,In-Store
+POS100173,2026-10-24,SR006,Shoprite Gqeberha North End,Sasko White Bread 700g,Bakery,2.0,19.29,Card,XS0018,In-Store
+POS100587,04-Jul-2026,SR001,Shoprite Soweto Maponya,Ace Maize Meal 5kg,  Pantry Staples ,2.0,71.23,EFT,,In-Store
+POS100118,16/11/2026,SR005,Shoprite Durban Umlazi,Ace Maize Meal 5kg,PANTRY STAPLES,2.0,63.24,Credit Card,,In-Store
+POS100233,2026/04/16,SR006,Shoprite Gqeberha North End,Sasko White Bread 700g,Bakery,,18.87,eft,,In-Store
+POS100122,08/01/2026 07:54,SR001,Shoprite Soweto Maponya,Rama Margarine 500g,pantry staples,500.0,35.72,Cash,XS0008,In-Store
+POS100215,10/22/2026 13:32,SR006,shoprite gqeberha north end,Ace Maize Meal 5kg,Pantry Staples,2.0,65.82,Card,XS0045,In-Store
+POS100453,05/09/2026,SR001,shoprite soweto maponya,Koo Baked Beans 410g,Pantry Staples,5.0,16.76,Cash,XS0199,In-Store
+POS100448,2026/06/24,SR005,Shoprite Durban Umlazi,Rooibos Tea 80s,BEVERAGES,4.0,41.57,E.F.T,,In-Store
+POS100297,25-Jun-2026,SR005,Shoprite Durban Umlazi,Omo Washing Powder 2kg,household,1.0,86.64,Card,,In-Store
+POS100247,02-May-2026,SR004,Shoprite Cape Town Khayelitsha,Clover Full Cream Milk 1L,Dairy,2.0,20.62,CARD,XS0070,In-Store
+POS100325,26-Apr-2026,SR001,Shoprite Soweto Maponya,Sasko White Bread 700g,Bakery,3.0,17.64,SASSA Card,,In-Store
+POS100253,09/12/2026 07:30,SR001,Shoprite Soweto Maponya,Tastic Rice 2kg,pantry staples,5.0,50.74,sassa,XS0115,In-Store
+POS100433,2026/06/10,SR004,Shoprite Cape Town Khayelitsha,Colgate Toothpaste 100ml,Personal Care,4.0,26.02,SASSA Card,XS0181,In-Store
+POS100404,2026-02-10,SR001,Shoprite Soweto Maponya,Sasko White Bread 700g,Bakery,6.0,17.65,SASSA Card,,In-Store
+POS100327,21-Jan-2026,SR003,Shoprite Pretoria Mamelodi,Sasko White Bread 700g,Bakery,1.0,19.01,Card,,In-Store
+POS100358,2026-10-23,SR005,Shoprite Durban Umlazi,Dettol Soap 150g,Personal Care,1.0,14.25, Cash ,XS0028,In-Store
+POS100272,2026/07/31,SR006,shoprite gqeberha north end,Danone Yoghurt 1kg,DAIRY,1.0,40.05,VOUCHER,,In-Store
+POS100435,27/05/2026,SR001,Shoprite Soweto Maponya,Koo Baked Beans 410g,Pantry Staples,1.0,16.65,EFT ,,In-Store
+POS100011,2026/11/17,SR003,,Omo Washing Powder 2kg,household,4.0,82.08,Cash,XS0200,In-Store
+POS100055,06/30/2026 18:59,SR005,  Shoprite Durban Umlazi ,Ricoffy Coffee 250g,  Beverages ,2.0,58.39,eft,XS0191,In-Store
+POS100589,21-Jan-2026,SR006,Shoprite Gqeberha North End,Vaseline Lotion 400ml,Personal Care,2.0,49.46,SASSA Card,XS0185,In-Store
+POS100574,04/06/2026,SR004,  Shoprite Cape Town Khayelitsha ,Colgate Toothpaste 100ml,Personal Care,1.0,27.34,E.F.T,XS0197,In-Store
+POS100278,22/07/2026,SR002,SHOPRITE JOHANNESBURG CBD,Chicken Braai Pack 2kg,Meat,3.0,115.93, Cash ,XS0078,In-Store
+POS100141,24/11/2026,SR004,Shoprite Cape Town Khayelitsha,Omo Washing Powder 2kg,household,1.0,86.52,Voucher,,In-Store
+POS100591,2026-09-13,SR005,Shoprite Durban Umlazi,Boerewors 1kg,MEAT,1.0,97.91,Card,XS0101,In-Store
+POS100206,06-Oct-2026,SR005,Shoprite Durban Umlazi,Omo Washing Powder 2kg,Household,5.0,86.42,SASSA Card,,In-Store
+POS100015,04-Feb-2026,SR002,SHOPRITE JOHANNESBURG CBD,Sasko White Bread 700g,bakery,1.0,18.79,Card,XS0034,In-Store
+POS100298,2026/01/12,SR001,shoprite soweto maponya,Rama Margarine 500g,Pantry Staples,1.0,36.21,Card,XS0164,In-Store
+POS100464,2026-10-21,SR005,Shoprite Durban Umlazi,Rooibos Tea 80s,Beverages,2.0,42.36,Cash,,In-Store
+POS100153,2026/09/30,SR005,  Shoprite Durban Umlazi ,Coca-Cola 2L,Beverages,2.0,,voucher,,In-Store
+POS100281,19/10/2026,SR006,shoprite gqeberha north end,Omo Washing Powder 2kg,Household,2.0,85.36,Voucher,XS0117,In-Store
+POS100578,20/08/2026,SR006,  Shoprite Gqeberha North End ,Ace Maize Meal 5kg,Pantry Staples,4.0,68.43,EFT,,In-Store
+POS100185,08/27/2026 08:40,SR006,Shoprite Gqeberha North End,Ricoffy Coffee 250g,Beverages,1.0,55.21,SASSA,XS0145,In-Store
+POS100193,2026-09-01,SR005,Shoprite Durban Umlazi,Albany Brown Bread 700g,Bakery,1.0,20.61,voucher,XS0081,In-Store
+POS100420,03/10/2026,SR001,Shoprite Soweto Maponya,Coca-Cola 2L,Beverages,2.0,26.69,Card,XS0037,In-Store
+POS100342,25-Aug-2026,SR003,Shoprite Pretoria Mamelodi,Ace Maize Meal 5kg,Pantry Staples,3.0,64.97,Sassa card,XS0072,In-Store
+POS100262,2026/07/02,SR004,Shoprite Cape Town Khayelitsha,Rooibos Tea 80s,Beverages,1.0,47.09,Voucher,XS0046,In-Store
+POS100151,21-Jul-2026,SR003,Shoprite Pretoria Mamelodi,Chicken Braai Pack 2kg,Meat,3.0,106.45,Cash,XS0012,In-Store
+POS100419,2026-02-27,SR002,  Shoprite Johannesburg CBD ,Ricoffy Coffee 250g,Beverages,1.0,58.25, Cash ,XS0178,In-Store
+POS100520,24-Sep-2026,SR001,Shoprite Soweto Maponya,Coca-Cola 2L,Beverages,1.0,,Card,XS0152,In-Store
+POS100455,22-Feb-2026,SR006,SHOPRITE GQEBERHA NORTH END,Chicken Braai Pack 2kg,Meat,5.0,109.99,Cash,XS0052,In-Store
+POS100494,27/07/2026,SR001,Shoprite Soweto Maponya,Albany Brown Bread 700g,Bakery,1.0,19.0,Cash,XS0138,In-Store
+POS100162,10/09/2026 09:41,SR003,Shoprite Pretoria Mamelodi,Sunlight Dish Liquid 750ml,Household,1.0,35.15,Cash,XS0194,In-Store
+POS100145,05/06/2026 20:44,SR004,,Handy Andy 750ml,HOUSEHOLD,1.0,31.7,SASSA,XS0119,In-Store
+POS100170,22/04/2026,SR003,Shoprite Pretoria Mamelodi,Dettol Soap 150g,Personal Care,3.0,16.29,Voucher,XS0136,In-Store
+POS100594,24/07/2026,SR006,  Shoprite Gqeberha North End ,Clover Full Cream Milk 1L,Dairy,2.0,22.36,cash,,In-Store
+POS100528,07/21/2026 10:19,SR005,  Shoprite Durban Umlazi ,Vaseline Lotion 400ml,Personal Care,3.0,49.2,Voucher,,In-Store
+POS100381,10-Feb-2026,SR004,shoprite cape town khayelitsha,Chicken Braai Pack 2kg,  Meat ,2.0,118.5, Cash ,XS0102,In-Store
+POS100376,19/05/2026,SR005,Shoprite Durban Umlazi,Ace Maize Meal 5kg,Pantry Staples,10.0,68.43,CASH,XS0003,In-Store
+POS100455,22-Feb-2026,SR006,SHOPRITE GQEBERHA NORTH END,Chicken Braai Pack 2kg,Meat,5.0,109.99,Cash,XS0052,In-Store
+POS100148,28-Aug-2026,SR006,Shoprite Gqeberha North End,Rooibos Tea 80s,BEVERAGES,,41.87,VOUCHER,,In-Store
+POS100474,2026-06-09,SR006,Shoprite Gqeberha North End,Clover Full Cream Milk 1L,Dairy,,22.15,VOUCHER,XS0121,In-Store
+POS100457,26/05/2026,SR002,shoprite johannesburg cbd,Handy Andy 750ml,  Household ,2.0,28.93,Card,XS0013,In-Store
+POS100221,2026-04-16,SR005,Shoprite Durban Umlazi,Dettol Soap 150g,Personal Care,1.0,14.55,Card,XS0181,In-Store
+POS100175,10-Mar-2026,SR004,SHOPRITE CAPE TOWN KHAYELITSHA,Colgate Toothpaste 100ml,Personal Care,1.0,27.35,voucher,,In-Store
+POS100268,2026-08-11,SR004,SHOPRITE CAPE TOWN KHAYELITSHA,Sasko White Bread 700g,bakery,2.0,18.85,VOUCHER,XS0077,In-Store
+POS100076,2026/10/05,SR006,SHOPRITE GQEBERHA NORTH END,Handy Andy 750ml,Household,2.0,28.92,SASSA Card,,In-Store
+POS100484,2026-11-03,SR001,Shoprite Soweto Maponya,Chicken Braai Pack 2kg,MEAT,1.0,119.97,Card,XS0169,In-Store
+POS100413,06/28/2026 20:56,SR004,Shoprite Cape Town Khayelitsha,Clover Full Cream Milk 1L,Dairy,4.0,23.39,EFT,XS0168,In-Store
+POS100007,18/05/2026,SR001,Shoprite Soweto Maponya,Rama Margarine 500g,Pantry Staples,4.0,35.32,SASSA Card,XS0128,In-Store
+POS100227,17-Feb-2026,SR002,  Shoprite Johannesburg CBD ,Ace Maize Meal 5kg,Pantry Staples,5.0,64.68,EFT,XS0102,In-Store
+POS100216,2026-08-19,SR005,Shoprite Durban Umlazi,Tastic Rice 2kg,Pantry Staples,2.0,48.54,EFT,XS0099,In-Store
+POS100099,17/09/2026,SR001,Shoprite Soweto Maponya,Coca-Cola 2L,beverages,3.0,28.07,VOUCHER,XS0072,In-Store
+POS100249,16-Feb-2026,SR002,Shoprite Johannesburg CBD,Vaseline Lotion 400ml,Personal Care,1.0,44.53, Cash ,XS0183,In-Store
+POS100106,24-Aug-2026,SR001,Shoprite Soweto Maponya,Colgate Toothpaste 100ml,Personal Care,5.0,23.9,Cash,XS0030,In-Store
+POS100119,01-Oct-2026,SR005,Shoprite Durban Umlazi,Coca-Cola 2L,Beverages,4.0,29.88,Card,XS0174,In-Store
+POS100207,01/23/2026 16:36,SR001,Shoprite Soweto Maponya,Rama Margarine 500g,Pantry Staples,3.0,33.1,Voucher,XS0026,In-Store
+POS100113,13/02/2026,SR005,SHOPRITE DURBAN UMLAZI,Ace Maize Meal 5kg,Pantry Staples,6.0,66.13,EFT,XS0157,In-Store
+POS100529,2026-07-17,SR003,  Shoprite Pretoria Mamelodi ,Colgate Toothpaste 100ml,Personal Care,1.0,26.94,EFT,,In-Store
+POS100305,13-Aug-2026,SR001,Shoprite Soweto Maponya,Ace Maize Meal 5kg,PANTRY STAPLES,3.0,63.4,EFT,XS0103,In-Store
+POS100020,2026/10/27,SR005,Shoprite Durban Umlazi,Handy Andy 750ml,Household,1.0,28.9,cash,,In-Store
+POS100427,2026/03/12,SR002,Shoprite Johannesburg CBD,Ace Maize Meal 5kg,Pantry Staples,2.0,68.41,Card,,In-Store
+POS100394,31-Aug-2026,SR002,Shoprite Johannesburg CBD,Vaseline Lotion 400ml,personal care,3.0,43.37,Card,,In-Store
+POS100383,2026/02/02,SR006,SHOPRITE GQEBERHA NORTH END,Clover Full Cream Milk 1L,Dairy,1.0,21.7,Cash,,In-Store
+POS100008,2026/10/03,SR004,Shoprite Cape Town Khayelitsha,Vaseline Lotion 400ml,Personal Care,1.0,43.68,voucher,XS0024,In-Store
+POS100161,2026-05-03,SR006,Shoprite Gqeberha North End,Excella Sunflower Oil 2L,Pantry Staples,1.0,93.8,Voucher,XS0106,In-Store
+POS100352,2026/05/13,SR005,Shoprite Durban Umlazi,Albany Brown Bread 700g,Bakery,5.0,18.46,Card,XS0185,In-Store
+POS100047,28/02/2026,SR002,Shoprite Johannesburg CBD,Sasko White Bread 700g,  Bakery ,3.0,17.73,Sassa card,XS0192,In-Store
+POS100424,27-Jun-2026,SR003,Shoprite Pretoria Mamelodi,Rooibos Tea 80s,  Beverages ,2.0,45.64,Cash,,In-Store
+POS100311,2026/09/17,SR004,Shoprite Cape Town Khayelitsha,Rooibos Tea 80s,Beverages,500.0,47.1,Cash,XS0147,In-Store
+POS100551,05/09/2026 15:21,SR005,shoprite durban umlazi,Excella Sunflower Oil 2L,Pantry Staples,1.0,91.63,cash,,In-Store
+POS100467,2026/10/26,SR003,Shoprite Pretoria Mamelodi,Dettol Soap 150g,Personal Care,3.0,16.3, Cash ,XS0141,In-Store
+POS100451,2026/06/23,SR003,Shoprite Pretoria Mamelodi,Clover Full Cream Milk 1L,Dairy,6.0,21.32,cash,,In-Store
+POS100364,2026-03-28,SR001,Shoprite Soweto Maponya,Chicken Braai Pack 2kg,Meat,2.0,116.01,Voucher,XS0071,In-Store
+POS100294,23/10/2026,SR001,Shoprite Soweto Maponya,Sasko White Bread 700g,Bakery,2.0,17.66,Card,XS0104,In-Store
+POS100218,2026/09/11,SR002,SHOPRITE JOHANNESBURG CBD,Handy Andy 750ml,HOUSEHOLD,1.0,30.94,Voucher,,In-Store
+POS100377,01-Oct-2026,SR002,Shoprite Johannesburg CBD,Dettol Soap 150g,  Personal Care ,2.0,16.48,Voucher,XS0102,In-Store
+POS100124,12/05/2026,SR004,Shoprite Cape Town Khayelitsha,Vaseline Lotion 400ml,Personal Care,3.0,,Cash,XS0074,In-Store
+POS100549,22/02/2026,SR001,SHOPRITE SOWETO MAPONYA,Danone Yoghurt 1kg,Dairy,,40.39,VOUCHER,XS0109,In-Store
+POS100200,09/24/2026 09:53,SR006,shoprite gqeberha north end,Handy Andy 750ml,  Household ,5.0,31.79,voucher,XS0112,In-Store
+POS100423,2026/04/06,SR001,Shoprite Soweto Maponya,Rooibos Tea 80s,Beverages,2.0,44.69,Cash,XS0136,In-Store
+POS100003,02/22/2026 08:34,SR002,SHOPRITE JOHANNESBURG CBD,Dettol Soap 150g,Personal Care,1.0,14.59,EFT,,In-Store
+POS100395,2026-04-12,SR005,Shoprite Durban Umlazi,Omo Washing Powder 2kg,household,1.0,81.76,EFT ,XS0004,In-Store
+POS100560,27-Mar-2026,SR001,Shoprite Soweto Maponya,Koo Baked Beans 410g,Pantry Staples,1.0,16.91,EFT,,In-Store
+POS100029,30/07/2026,SR002,  Shoprite Johannesburg CBD ,Tastic Rice 2kg,Pantry Staples,5.0,47.68,eft,,In-Store
+POS100534,15-Jan-2026,SR006,Shoprite Gqeberha North End,Coca-Cola 2L,Beverages,2.0,28.66,Card,XS0124,In-Store
+POS100021,03/03/2026,SR001,Shoprite Soweto Maponya,Chicken Braai Pack 2kg,MEAT,1.0,118.71,Sassa card,XS0134,In-Store
+POS100032,2026/08/12,SR001,SHOPRITE SOWETO MAPONYA,Danone Yoghurt 1kg,Dairy,2.0,40.06,eft,,In-Store
+POS100576,2026/08/04,SR001,Shoprite Soweto Maponya,Tastic Rice 2kg,Pantry Staples,3.0,51.29,eft,XS0048,In-Store
+POS100492,19-Jul-2026,SR005,Shoprite Durban Umlazi,Albany Brown Bread 700g,Bakery,6.0,19.92,EFT,XS0010,In-Store
+POS100348,10/19/2026 09:58,SR006,Shoprite Gqeberha North End,Excella Sunflower Oil 2L,Pantry Staples,4.0,89.04,Voucher,,In-Store
+POS100477,2026/11/06,SR003,Shoprite Pretoria Mamelodi,Excella Sunflower Oil 2L,Pantry Staples,5.0,85.68,CASH,XS0180,In-Store
+POS100082,07-Nov-2026,SR006,,Sunlight Dish Liquid 750ml,household,4.0,35.81,Credit Card,XS0161,In-Store
+POS100495,2026-09-08,SR002,Shoprite Johannesburg CBD,Boerewors 1kg,Meat,1.0,86.46,Credit Card,XS0162,In-Store
+POS100382,09/24/2026 14:41,SR003,shoprite pretoria mamelodi,Vaseline Lotion 400ml,Personal Care,4.0,49.08,voucher,XS0191,In-Store
+POS100010,2026-11-25,SR001,  Shoprite Soweto Maponya ,Danone Yoghurt 1kg,dairy,3.0,41.21,EFT ,,In-Store
+POS100323,2026/06/01,SR002,SHOPRITE JOHANNESBURG CBD,Coca-Cola 2L,Beverages,3.0,27.21,CASH,,In-Store
+POS100411,26/10/2026,SR001,  Shoprite Soweto Maponya ,Vaseline Lotion 400ml,  Personal Care ,2.0,43.67,EFT,XS0056,In-Store
+POS100171,08/10/2026,SR006,Shoprite Gqeberha North End,Ricoffy Coffee 250g,beverages,1.0,56.89,Cash,XS0053,In-Store
+POS100564,2026/05/18,SR005,Shoprite Durban Umlazi,Sunlight Dish Liquid 750ml,Household,1.0,36.1,SASSA Card,,In-Store
+POS100441,18/11/2026,SR005,SHOPRITE DURBAN UMLAZI,Sasko White Bread 700g,bakery,1.0,18.57,Voucher,XS0009,In-Store
+POS100405,2026-02-06,SR006,Shoprite Gqeberha North End,Albany Brown Bread 700g,Bakery,,18.8,CASH,XS0049,In-Store
+POS100103,09/06/2026 17:21,SR005,Shoprite Durban Umlazi,Albany Brown Bread 700g,bakery,3.0,18.82,SASSA Card,XS0029,In-Store
+POS100271,07/09/2026 10:11,SR006,SHOPRITE GQEBERHA NORTH END,Handy Andy 750ml,Household,2.0,29.15,SASSA,XS0039,In-Store
+POS100531,01-Sep-2026,SR002,SHOPRITE JOHANNESBURG CBD,Boerewors 1kg,Meat,0.0,87.43,EFT,XS0105,In-Store
+POS100316,08-Apr-2026,SR002,SHOPRITE JOHANNESBURG CBD,Danone Yoghurt 1kg,Dairy,6.0,40.35,SASSA Card,,In-Store
+POS100355,2026/09/01,SR006,SHOPRITE GQEBERHA NORTH END,Dettol Soap 150g,Personal Care,4.0,15.6,Card,XS0124,In-Store
+POS100350,19/04/2026,SR004,shoprite cape town khayelitsha,Tastic Rice 2kg,Pantry Staples,1.0,51.35,EFT,XS0107,In-Store
+POS100144,2026/11/25,SR005,  Shoprite Durban Umlazi ,Albany Brown Bread 700g,bakery,4.0,18.12,Cash,XS0008,In-Store
+POS100062,06/02/2026,SR002,,Coca-Cola 2L,Beverages,3.0,29.54,SASSA Card,XS0051,In-Store
+POS100270,2026-02-11,SR002,  Shoprite Johannesburg CBD ,Danone Yoghurt 1kg,Dairy,1.0,39.02,EFT,XS0024,In-Store
+POS100459,10/01/2026 08:20,SR006,Shoprite Gqeberha North End,Vaseline Lotion 400ml,PERSONAL CARE,3.0,44.85,Card,XS0025,In-Store
+POS100116,2026/03/07,SR001,SHOPRITE SOWETO MAPONYA,Coca-Cola 2L,Beverages,2.0,29.29,EFT,XS0080,In-Store
+POS100086,25/02/2026,SR003,Shoprite Pretoria Mamelodi,Boerewors 1kg,Meat,2.0,94.11,EFT,XS0157,In-Store
+POS100049,22-Feb-2026,SR002,Shoprite Johannesburg CBD,Clover Full Cream Milk 1L,Dairy,2.0,23.09,card,XS0110,In-Store
+POS100361,2026-10-09,SR004,shoprite cape town khayelitsha,Tastic Rice 2kg,Pantry Staples,1.0,51.3,eft,,In-Store
+POS100137,13/04/2026,SR006,Shoprite Gqeberha North End,Vaseline Lotion 400ml,Personal Care,1.0,46.87,SASSA Card,XS0023,In-Store
+POS100134,23/03/2026,SR001,Shoprite Soweto Maponya,Clover Full Cream Milk 1L,Dairy,3.0,21.72,Voucher,XS0061,In-Store
+POS100362,2026/07/09,SR004,SHOPRITE CAPE TOWN KHAYELITSHA,Chicken Braai Pack 2kg,Meat,2.0,105.55,Card,XS0134,In-Store
+POS100341,2026-08-08,SR003,  Shoprite Pretoria Mamelodi ,Boerewors 1kg,Meat,1.0,93.14,EFT,XS0071,In-Store
+POS100452,12-Sep-2026,SR003,Shoprite Pretoria Mamelodi,Rooibos Tea 80s,Beverages,,42.59, Cash ,XS0096,In-Store

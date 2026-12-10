@@ -1,0 +1,5 @@
+# Task 1: Business Problem Statement
+
+Shoprite operates stores across Gauteng, the Western Cape, KwaZulu-Natal and the Eastern Cape, and each branch records sales through tills, online orders and loyalty systems. These sources contain missing values, duplicate transactions, inconsistent date formats, mixed store and payment labels, and impossible quantities or prices. Poor-quality data causes inaccurate stock replenishment, so popular products run out while slow lines are overstocked. Management reports become unreliable, branch comparisons are misleading, and finance cannot trust revenue figures. Customers also lose confidence when loyalty points and prices appear wrong. This project builds a repeatable Python and pandas pipeline that explores, cleans, combines and validates the data into one trusted sales dataset with a Total_Sales measure and a KPI dictionary. Expected benefits include accurate reporting, better replenishment decisions, fewer revenue errors, and stronger customer trust across all branches.
+
+**Word count: 134** (requirement: 100-150)

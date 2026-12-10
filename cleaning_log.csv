@@ -1,0 +1,10 @@
+Step,Count
+POS raw rows,630
+POS exact duplicates removed,30
+POS duplicate IDs removed,0
+POS invalid prices set to missing,12
+POS missing prices imputed,36
+POS rows dropped (missing/invalid quantity),42
+Online raw rows,158
+Online clean rows,140
+Final combined clean rows,698
